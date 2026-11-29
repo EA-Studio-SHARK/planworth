@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-29",
+  "days": 1,
+  "headline": "前Cursor工程师开源100x技能，要把提示词收成可形式化验证的生产代码，代理技能这周都在管写法和审美。",
+  "headlineEn": "A former Cursor engineer released a skill that tries to turn prompts into formally verified production code, while other agent skills tighten how models write and how the UI looks.",
+  "lead": {
+    "source": "github",
+    "name": "DeadInternetStudios/100x-engineer-skill",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "zh": "前Cursor工程师写的技能，把提示词收成可形式化验证、可上生产的代码。",
+    "en": "A skill from a former Cursor engineer that pushes prompts toward formally checked, shippable code.",
+    "stars": 1826,
+    "gain": 860,
+    "why": "作者称每月能往生产合入超过一千个PR，回滚率低于百分之二。对每天使用Claude和编程代理的人，这是把「差不多能跑」改成可验证交付的一次实验。",
+    "whyEn": "The author says it backs more than a thousand production PRs a month, with rollbacks under two percent. For people who live in Claude and coding agents, it is a bid to replace almost-working patches with checked delivery."
+  },
+  "sections": [
+    {
+      "title": "少写代码、出货前挡住AI腔",
+      "titleEn": "Write less, and catch the generic AI look before it ships",
+      "items": [
+        {
+          "source": "github",
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "zh": "对照实验里，README称代码量下降百分之五十三，带测试的风险逻辑升到百分之九十八。",
+          "en": "The README reports a Claude Code comparison with fifty-three percent less code, and tested risky logic rising to ninety-eight percent.",
+          "stars": 200885,
+          "gain": 683
+        },
+        {
+          "source": "github",
+          "name": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "zh": "编程代理可先用设计口令把界面往利落和更大胆推，再审一遍再出货。",
+          "en": "Gives coding agents a small set of design commands to push the UI, then a review pass before the generic look ships.",
+          "stars": 118571,
+          "gain": 443
+        }
+      ]
+    },
+    {
+      "title": "Claude Code的技能框架、网上对证与控制室",
+      "titleEn": "Skills, a web gut-check, and a control room for Claude Code",
+      "items": [
+        {
+          "source": "github",
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "zh": "用可组合技能和固定流程，约束编程代理按方法做事。",
+          "en": "A methodology of composable skills so coding agents follow a defined workflow instead of improvising.",
+          "stars": 329215,
+          "gain": 804
+        },
+        {
+          "source": "github",
+          "name": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "zh": "给Claude Code、Codex、OpenCode和Cursor用的代理运行层，把习惯、记忆和安全策略收在一起。",
+          "en": "A runtime layer for Claude Code, Codex, OpenCode, and Cursor that keeps habits, memory, and security policy in one place.",
+          "stars": 312545,
+          "gain": 604
+        },
+        {
+          "source": "producthunt",
+          "name": "gutcheck",
+          "url": "https://www.producthunt.com/products/gutcheck-2",
+          "zh": "在Claude Code里把你的直觉拿到网上对一下。",
+          "en": "Inside Claude Code, it checks a hunch against what is already on the public web."
+        },
+        {
+          "source": "producthunt",
+          "name": "airoom",
+          "url": "https://www.producthunt.com/products/airoom",
+          "zh": "开源的Claude Code代理控制室。",
+          "en": "An open-source ops room for the Claude Code agents you already run."
+        }
+      ]
+    },
+    {
+      "title": "开源编程代理与长程编码模型",
+      "titleEn": "Open-source coding agents and a long-horizon coding model",
+      "items": [
+        {
+          "source": "github",
+          "name": "anomalyco/opencode",
+          "url": "https://github.com/anomalyco/opencode",
+          "zh": "终端里可跑的开源编程代理。",
+          "en": "An open-source coding agent you can run locally in the terminal.",
+          "stars": 229836,
+          "gain": 191
+        },
+        {
+          "source": "github",
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "zh": "精简的代理框架，可按工作流改扩展和技能，并带终端界面与编程CLI。",
+          "en": "A small agent harness you reshape with extensions and skills, plus a terminal UI and a coding CLI.",
+          "stars": 124557,
+          "gain": 202
+        },
+        {
+          "source": "producthunt",
+          "name": "Cognition SWE-2.1",
+          "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+          "zh": "面向长程任务的编码模型，官方称另有快十倍的Ultrafast模式。",
+          "en": "A coding model aimed at long-horizon work, with an Ultrafast mode the team says is ten times faster."
+        }
+      ]
+    }
+  ]
+}
