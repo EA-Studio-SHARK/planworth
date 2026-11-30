@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-30",
+  "days": 1,
+  "headline": "用自己的 Claude Code 或 Codex 订阅拉起一队机器人，Orca 把 Slack、手机和远程机器接到同一套开源运行时。",
+  "headlineEn": "Point your existing Claude Code or Codex plan at a pack of bots, reachable from Slack, a phone, or a remote machine.",
+  "lead": {
+    "source": "github",
+    "name": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "zh": "开源机器人运行时，用已有的 Claude Code 或 Codex 订阅，在桌面、手机和远程环境调度一队代理。",
+    "en": "Point the Claude Code or Codex plan you already have at a pack of bots, then talk to them from a desktop, a phone, or a remote box.",
+    "stars": 145534,
+    "gain": 1656,
+    "why": "每天在终端里赶活的人，可以把同一套订阅接到 Slack 和手机；代理要人拍板时，切回一个标签页就能接手。",
+    "whyEn": "For people who live in Claude Code or Codex, the same subscription can take jobs from Slack or a phone, and a human can step in from one tab."
+  },
+  "sections": [
+    {
+      "title": "技能包从自用目录走到安装前评分",
+      "titleEn": "Homegrown skills and scores before install",
+      "items": [
+        {
+          "source": "github",
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "zh": "从日常 .agents 目录抽出可组合的小技能，强调可控、可改，而不是把工程流程交给大框架。",
+          "en": "Daily engineering skills, kept small so you can fork and mix them instead of handing the process to a framework.",
+          "stars": 335694,
+          "gain": 828
+        },
+        {
+          "source": "github",
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "zh": "公开仓库收录 Anthropic 的 Agent Skills 实现，教 Claude 用文件夹完成可重复的专项任务。",
+          "en": "Official skill folders that Claude loads when a specialized, repeatable task shows up.",
+          "stars": 202400,
+          "gain": 414
+        },
+        {
+          "source": "producthunt",
+          "name": "Skillland",
+          "url": "https://www.producthunt.com/products/skillland",
+          "zh": "安装 agent skills 前先看评分。",
+          "en": "A leaderboard-style check on agent skills ahead of install."
+        }
+      ]
+    },
+    {
+      "title": "录屏给代理看，下次会话还记得",
+      "titleEn": "Eyes on the screen and memory between sessions",
+      "items": [
+        {
+          "source": "github",
+          "name": "clipy-recorder/clipy",
+          "url": "https://github.com/clipy-recorder/clipy",
+          "zh": "录下屏幕并配解说，分享对象和 AI 代理都能看懂这段画面。",
+          "en": "Record the screen with narration so both teammates and agents can watch the same clip.",
+          "stars": 1460,
+          "gain": 869
+        },
+        {
+          "source": "github",
+          "name": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "zh": "跨会话保存代理上下文，压缩后再注入后续对话，兼容 Claude Code、Codex 等。",
+          "en": "Compress what an agent did this session and feed the useful bits into the next one, across Claude Code, Codex, and similar tools.",
+          "stars": 120686,
+          "gain": 228
+        }
+      ]
+    },
+    {
+      "title": "把一队代理当成工程组织来管",
+      "titleEn": "Run agents like an engineering org",
+      "items": [
+        {
+          "source": "github",
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "zh": "开源控制台，用来给一队工作代理分目标、跟任务和成本。",
+          "en": "A dashboard for assigning goals to a crew of work agents and tracking tasks plus cost.",
+          "stars": 118236,
+          "gain": 309
+        },
+        {
+          "source": "github",
+          "name": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "zh": "YC 总裁公开自己的 Claude Code 配置，用斜杠命令覆盖产品、架构、设计、评审、QA 和发布。",
+          "en": "Garry Tan's Claude Code command set, covering product calls, architecture, design review, QA, and release.",
+          "stars": 143045,
+          "gain": 138
+        },
+        {
+          "source": "producthunt",
+          "name": "Pulldog",
+          "url": "https://www.producthunt.com/products/pulldog",
+          "zh": "手机里查看待处理的 PR。",
+          "en": "A mobile inbox for pull requests."
+        }
+      ]
+    },
+    {
+      "title": "提供商切换和面向写代码的新模型",
+      "titleEn": "Provider switching and a coding-focused model",
+      "items": [
+        {
+          "source": "github",
+          "name": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "zh": "桌面里一键切换 API 提供商，并集中管理 MCP、Skills 和 Prompts。",
+          "en": "Switch API providers from a desktop app and keep MCP, skills, and prompts together.",
+          "stars": 158038,
+          "gain": 200
+        },
+        {
+          "source": "producthunt",
+          "name": "GLM-5.4",
+          "url": "https://www.producthunt.com/products/z-ai",
+          "zh": "Z.ai 发布面向写代码场景的 loop transformer。",
+          "en": "Z.ai put out a loop transformer positioned for coding."
+        }
+      ]
+    }
+  ]
+}
