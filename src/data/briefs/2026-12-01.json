@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-01",
+  "days": 1,
+  "headline": "Firecrawl 今日领涨，编程代理可把网页和外部数据源接到现有工具里。审美技能、代码图谱和更短回复同一天挤进候选。",
+  "headlineEn": "Firecrawl leads the board as agents get a pipe to the web and source data. Taste skills, repo graphs, and shorter replies show up the same day.",
+  "lead": {
+    "source": "github",
+    "name": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "zh": "把代理接到网页搜索、读页，以及财报、论文等数据源。",
+    "en": "Wires agents to live pages and to source libraries such as filings and papers, inside the tools they already run.",
+    "stars": 214090,
+    "gain": 1013,
+    "why": "今日涨星最多的仓库让代理在现有工具里搜网页、读页面，并查询财报与论文等来源。仓库含本地二进制和自托管服务，省掉自己拼爬虫这一层。",
+    "whyEn": "It posted the largest star gain on the list. The repository covers a local binary and a self-hosted server, so teams do not have to maintain their own crawl-and-clean stack."
+  },
+  "sections": [
+    {
+      "title": "编程代理的审美、纸艺与像素技能",
+      "titleEn": "Taste, paper, and pixel skills for coding agents",
+      "items": [
+        {
+          "source": "github",
+          "name": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "zh": "给编程代理补美术方向、参考图和浏览器验收，少出套模板页面。",
+          "en": "Pushes coding agents to pick a direction, use references, and check the page in a browser instead of shipping stock layouts.",
+          "stars": 123892,
+          "gain": 752
+        },
+        {
+          "source": "github",
+          "name": "xikhar/papercraft",
+          "url": "https://github.com/xikhar/papercraft",
+          "zh": "按弹出式纸模型风格做游戏、互动场景、网页和动画。",
+          "en": "A skill for games, scenes, pages, and motion that read as hinged paper standing on a photographed board.",
+          "stars": 2288,
+          "gain": 489
+        },
+        {
+          "source": "github",
+          "name": "danielwh2/sprite-stacking",
+          "url": "https://github.com/danielwh2/sprite-stacking",
+          "zh": "用四视图像素画叠成可旋转的伪三维精灵，适配多种编程代理。",
+          "en": "Stacks four pixel-art views into sprites you can spin, for Claude Code, Codex, Cursor, and similar agents.",
+          "stars": 1329,
+          "gain": 100
+        },
+        {
+          "source": "producthunt",
+          "name": "Hexby.ai",
+          "url": "https://www.producthunt.com/products/hexby-ai",
+          "zh": "在代码库里，和代理及团队一起做设计。",
+          "en": "Design work happens in the repo, beside your agents and your team."
+        }
+      ]
+    },
+    {
+      "title": "缩短代理输出与开源小模型",
+      "titleEn": "Shorter agent traces and small open models",
+      "items": [
+        {
+          "source": "github",
+          "name": "JuliusBrussee/caveman",
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "zh": "用技能加本地代理压缩输出；作者称相对 Codex 的单位花费约低百分之二十一。",
+          "en": "A skill and local proxy that shortens replies and tool traces while keeping the original recoverable. The authors report about 21% lower cost than Codex per solved Terminal-Bench 4 task.",
+          "stars": 124106,
+          "gain": 367
+        },
+        {
+          "source": "github",
+          "name": "opensetlabs/openset-llm",
+          "url": "https://github.com/opensetlabs/openset-llm",
+          "zh": "在普通 CPU、八吉内存上做本地推理，并提供兼容 OpenAI 的服务。",
+          "en": "Local LLM serving on CPU-only machines with 8 GB of RAM, behind an OpenAI-compatible API, according to the README.",
+          "stars": 2991,
+          "gain": 343
+        },
+        {
+          "source": "producthunt",
+          "name": "Mistral Clipstral",
+          "url": "https://www.producthunt.com/products/mistral-7b",
+          "zh": "Mistral 的十二亿参数开源模型，用于多模态检索。",
+          "en": "Mistral released a 1.2B open checkpoint meant for retrieving across modalities."
+        }
+      ]
+    },
+    {
+      "title": "代码图谱、协作设计台与软件工厂",
+      "titleEn": "Code graphs, shared design desks, and software factories",
+      "items": [
+        {
+          "source": "github",
+          "name": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "zh": "代码、文档、表结构和 PDF 可编成可查询图谱，本地语法树解析。",
+          "en": "Parses the tree on the machine so agents can query how files, docs, schemas, and PDFs connect.",
+          "stars": 155651,
+          "gain": 592
+        },
+        {
+          "source": "github",
+          "name": "nexu-io/open-design",
+          "url": "https://github.com/nexu-io/open-design",
+          "zh": "本地优先的开源工作区，团队和设计代理一起做原型、网站和演示。",
+          "en": "A local-first open workspace where people and design agents share prototypes, sites, and decks.",
+          "stars": 110502,
+          "gain": 257
+        },
+        {
+          "source": "producthunt",
+          "name": "Obvious",
+          "url": "https://www.producthunt.com/products/obvious",
+          "zh": "用来搭建自己想要的软件工厂。",
+          "en": "A kit for assembling the software factory you have in mind."
+        }
+      ]
+    }
+  ]
+}
