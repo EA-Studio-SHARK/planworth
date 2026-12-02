@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-03",
+  "days": 2,
+  "headline": "把品牌 DESIGN.md 丢进仓库，编程代理就能按同一套视觉语言生成界面，两日涨超三千星。",
+  "headlineEn": "Drop a brand DESIGN.md into the repo so coding agents generate UI in one visual language, with over three thousand new stars in two days.",
+  "lead": {
+    "source": "github",
+    "name": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "zh": "收集热门品牌设计系统的 DESIGN.md，放进仓库后让编程代理按同一套视觉规则生成界面。",
+    "en": "A curated set of brand DESIGN.md files; place one in the project and coding agents generate UI under the same visual rules.",
+    "stars": 131105,
+    "gain": 3261,
+    "why": "读者每天把界面交给 Claude 和编程代理，缺的往往不是模型，而是一份可被读取的设计约束。这份清单把品牌设计系统写成纯文本 DESIGN.md，丢进仓库即可让代理按同一套语言出页面。",
+    "whyEn": "Readers already hand UI work to Claude and coding agents. The gap is a design contract those agents can read. This list turns brand systems into plain-text DESIGN.md files you drop into the repo so generated pages stay in one visual language."
+  },
+  "sections": [
+    {
+      "title": "人和代理共用同一套工程流程",
+      "titleEn": "One shared engineering workflow for people and agents",
+      "items": [
+        {
+          "source": "github",
+          "name": "sherwinvishesh/clara",
+          "url": "https://github.com/sherwinvishesh/clara",
+          "zh": "看板是仓库里的 Markdown 文件，人用命令行和网页，代理走 MCP。",
+          "en": "Work items live as Markdown in git. People use a CLI or a web board; agents pick up the same tickets over MCP.",
+          "stars": 718,
+          "gain": 400
+        },
+        {
+          "source": "github",
+          "name": "addyosmani/agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "zh": "把资深工程师的流程与质量门封装成技能，供编程代理按阶段执行。",
+          "en": "Senior engineering workflows and quality gates, packaged as skills that coding agents can follow from plan through review.",
+          "stars": 122046,
+          "gain": 323
+        },
+        {
+          "source": "producthunt",
+          "name": "Friday",
+          "url": "https://www.producthunt.com/products/friday-work",
+          "zh": "写代码的是 Claude Code，做审查的是 Codex，发布仍由你来。",
+          "en": "Writing happens in Claude Code, review happens in Codex, and shipping stays with you."
+        },
+        {
+          "source": "producthunt",
+          "name": "Software Factory Security",
+          "url": "https://www.producthunt.com/products/permit-io",
+          "zh": "面向一群 AI 编程代理的访问控制。",
+          "en": "Permission controls built for many AI coding agents running as a fleet."
+        }
+      ]
+    },
+    {
+      "title": "用代理迁热点路径，并做可用性测试",
+      "titleEn": "Port hot paths with agents and run usability tests",
+      "items": [
+        {
+          "source": "github",
+          "name": "erkamyaman/rust-anything",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "zh": "把应用一段段改写成 Rust，每一步都对照原程序是否同行为。",
+          "en": "Port an app to Rust incrementally, verifying each slice still matches the original behavior.",
+          "stars": 13003,
+          "gain": 672
+        },
+        {
+          "source": "github",
+          "name": "EL4CTEO/fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "zh": "不要整仓重写：README 称只把最慢的约百分之五交给代理改成 Rust。",
+          "en": "Per the README, skip a full rewrite and have your coding agent move only the slowest slice, about five percent, to Rust.",
+          "stars": 5494,
+          "gain": 272
+        },
+        {
+          "source": "github",
+          "name": "pierridotite/mobile-agent-testers",
+          "url": "https://github.com/pierridotite/mobile-agent-testers",
+          "zh": "用二十个 Claude Code 代理在免费 Runner 上并行测不同手机。",
+          "en": "Twenty Claude Code agents test in parallel on free GitHub runners, each on a different phone.",
+          "stars": 3180,
+          "gain": 210
+        },
+        {
+          "source": "producthunt",
+          "name": "Phanera",
+          "url": "https://www.producthunt.com/products/phanera",
+          "zh": "开源的 AI 人设，用来对网站做可用性测试。",
+          "en": "Open-source personas that walk through a website to check usability."
+        }
+      ]
+    },
+    {
+      "title": "剪贴板里的隐藏提示词与代理攻击检测",
+      "titleEn": "Hidden clipboard prompts and agent-attack detections",
+      "items": [
+        {
+          "source": "producthunt",
+          "name": "Snuggly",
+          "url": "https://www.producthunt.com/products/snuggly",
+          "zh": "Mac 剪贴板历史会去掉跟踪器和隐藏提示词。",
+          "en": "On Mac, keep clipboard history while stripping trackers and buried prompts."
+        },
+        {
+          "source": "github",
+          "name": "ThreatDefence/agentic-attack-detections",
+          "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+          "zh": "针对多款 AI 代理攻击框架的检测规则与 IOC。",
+          "en": "Detection rules and indicators covering multiple AI agent attack frameworks.",
+          "stars": 1100,
+          "gain": 129
+        }
+      ]
+    }
+  ]
+}
