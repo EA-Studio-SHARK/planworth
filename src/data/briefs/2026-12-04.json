@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-04",
+  "days": 1,
+  "headline": "专项人设代理可以一键装进 Claude Code 和 Cursor，Agency Agents 还出了跨系统桌面端。",
+  "headlineEn": "A desktop app now drops a roster of specialist agents into Claude Code and Cursor without cloning the repo.",
+  "lead": {
+    "source": "github",
+    "name": "msitarzewski/agency-agents",
+    "url": "https://github.com/msitarzewski/agency-agents",
+    "zh": "一组带人设与交付流程的专项代理，配套桌面应用可一键装进 Claude Code、Cursor、Codex 等。",
+    "en": "A roster of specialist agents with personas, plus a desktop app that installs them into Claude Code, Cursor, and Codex.",
+    "stars": 172958,
+    "gain": 1975,
+    "why": "日常写代码的人已经在用 Claude Code 和 Cursor，缺的是可复用的专项角色而不是再装一个聊天窗口。这个仓库把前端、审稿、社区运营等人设做成可安装清单，并提供跨系统桌面端，省掉自己克隆仓库和写脚本的步骤。",
+    "whyEn": "Daily users already sit in Claude Code and Cursor. They need named roles with a process, not another chat box. This repo packages those personas and a cross-platform installer so you skip cloning and scripting."
+  },
+  "sections": [
+    {
+      "title": "给编程代理装技能、审美和校验",
+      "titleEn": "Skills for process, taste, and checks",
+      "items": [
+        {
+          "source": "github",
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "zh": "一套可组合的技能与开发方法，让编程代理按固定流程使用这些技能。",
+          "en": "A pack of composable skills and a working method that tells coding agents when to use each one.",
+          "stars": 332202,
+          "gain": 971
+        },
+        {
+          "source": "github",
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "zh": "把代理调成少写代码的资深开发。README 称代码量降百分之五十三，并在 Claude Code 里对照过。",
+          "en": "A skill that pushes agents to write less. The README claims 53 percent less code and a Claude Code bake-off.",
+          "stars": 204259,
+          "gain": 748
+        },
+        {
+          "source": "github",
+          "name": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "zh": "给编程代理一套设计用语，用 polish、critique 等指令压住生成界面的廉价感。",
+          "en": "A shared design vocabulary so agents can polish, critique, and audit UI before it ships.",
+          "stars": 121502,
+          "gain": 677
+        },
+        {
+          "source": "github",
+          "name": "DeadInternetStudios/100x-engineer-skill",
+          "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+          "zh": "出自前 Cursor 工程师的技能，把任务拆成小块做形式化校验后再组装。",
+          "en": "A skill from a former Cursor engineer that splits work into blocks and formally checks each one.",
+          "stars": 3976,
+          "gain": 426
+        }
+      ]
+    },
+    {
+      "title": "代理运行层、沙箱和本地推理",
+      "titleEn": "Harnesses, sandboxes, and on-machine inference",
+      "items": [
+        {
+          "source": "github",
+          "name": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "zh": "面向 Claude Code 与 Cursor 的代理运行层，含技能、记忆和安全，并提醒只用官方源。",
+          "en": "A harness for Claude Code and Cursor covering skills, memory, and security, with a warning against unofficial mirrors.",
+          "stars": 315862,
+          "gain": 726
+        },
+        {
+          "source": "producthunt",
+          "name": "CreateOS Sandbox OSS",
+          "url": "https://www.producthunt.com/products/createos",
+          "zh": "开源的 AI 代理沙箱，官方称安全。",
+          "en": "Open-source sandboxes for agents; the listing calls them secure."
+        },
+        {
+          "source": "github",
+          "name": "alesha-pro/llm.asm",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "zh": "用纯汇编写出 Qwen3-0.6B 推理和可引导系统，总共几十 KB，没有 C 也没有 libc。",
+          "en": "Qwen3-0.6B inference and a bootable OS in pure x86-64 assembly, tens of kilobytes, no C or libc.",
+          "stars": 5516,
+          "gain": 740
+        },
+        {
+          "source": "github",
+          "name": "sybil-solutions/inference-optimisation-skill",
+          "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+          "zh": "教代理在任意硬件和量化下，逐项测量并抬高本地模型的解码与预填充速度。",
+          "en": "A skill that has an agent measure and raise local decode, prefill, and KV speed on whatever hardware you have.",
+          "stars": 3192,
+          "gain": 131
+        }
+      ]
+    },
+    {
+      "title": "把 Claude 接到语音、数据和电路板",
+      "titleEn": "Voice, fitness data, and boards inside Claude",
+      "items": [
+        {
+          "source": "producthunt",
+          "name": "VoxFusion Command Mode",
+          "url": "https://www.producthunt.com/products/voxfusion",
+          "zh": "用本机 AI 命令行，在任意应用里下语音指令。",
+          "en": "Issue spoken commands in any app through the AI CLIs you already run locally."
+        },
+        {
+          "source": "github",
+          "name": "Tasihi89/vibe-learning",
+          "url": "https://github.com/Tasihi89/vibe-learning",
+          "zh": "在自己的 Mac 上用已登录的 Claude Code，边讲边画图解释一个概念。",
+          "en": "On your Mac, your own Claude Code login talks through a topic while drawing a diagram.",
+          "stars": 569,
+          "gain": 152
+        },
+        {
+          "source": "producthunt",
+          "name": "athletedata MCP",
+          "url": "https://www.producthunt.com/products/athletedata-mcp",
+          "zh": "接入 Garmin、WHOOP 等四十多个应用的数据到 Claude 和 ChatGPT。",
+          "en": "Pull Garmin, WHOOP, and dozens of other fitness apps into Claude and ChatGPT."
+        },
+        {
+          "source": "producthunt",
+          "name": "siliXon",
+          "url": "https://www.producthunt.com/products/silixon",
+          "zh": "直接在 ChatGPT 或 Claude 里设计电路板并下单。",
+          "en": "Sketch a board in ChatGPT or Claude and send it out for fabrication."
+        }
+      ]
+    }
+  ]
+}
