@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-05",
+  "days": 1,
+  "headline": "面向智能体的纯 Rust 无头三维引擎 Forma 一日增三千余星，微软 Freehand 称精简运行时在对照中压过 Claude Code。",
+  "headlineEn": "Forma, a tiny Rust headless 3D engine for agents, added thousands of stars in a day, while Microsoft's Freehand says a short harness beat Claude Code in its tests.",
+  "lead": {
+    "source": "github",
+    "name": "wrong-nebula/forma",
+    "url": "https://github.com/wrong-nebula/forma",
+    "zh": "纯 Rust 无头三维引擎，面向智能体提供建模 CLI 与 MCP 服务。",
+    "en": "A compact Rust engine for agent-side 3D solid modeling, with a CLI and MCP server.",
+    "stars": 7937,
+    "gain": 3260,
+    "why": "智能体做三维常要拖起近千兆的 Blender 和无头脚本。Forma 把实体建模、布尔和预览收进一个纯 Rust 小二进制，并带 CLI 与 MCP。",
+    "whyEn": "Agents doing 3D still drag around a huge Blender stack. Forma folds solids, booleans, and preview into one small Rust binary, plus a CLI and MCP server."
+  },
+  "sections": [
+    {
+      "title": "精简运行时与自带订阅的机器人舰队",
+      "titleEn": "Lean runtimes and bring-your-own-subscription bot fleets",
+      "items": [
+        {
+          "source": "github",
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand",
+          "zh": "微软开源智能体运行时，约两百字提示与单一 bash 工具，作者称在对照中分数领先且花费更低。",
+          "en": "Microsoft's agent runtime gives a frontier model a short prompt, one bash tool, and a context file it edits itself.",
+          "stars": 1763,
+          "gain": 701
+        },
+        {
+          "source": "github",
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "zh": "用你自己的 Claude Code 或 Codex 订阅，在桌面、手机和远程拉起一队机器人。",
+          "en": "Bring your own coding-agent subscription and dispatch bots from desktop, mobile, or a remote box.",
+          "stars": 156678,
+          "gain": 2596
+        },
+        {
+          "source": "producthunt",
+          "name": "NotchOne",
+          "url": "https://www.producthunt.com/products/notchone",
+          "zh": "把 Claude Code 与 Codex 放进 Mac 刘海区域显示。",
+          "en": "Places Claude Code and Codex in the laptop notch."
+        }
+      ]
+    },
+    {
+      "title": "可组合技能包与跨会话记忆",
+      "titleEn": "Composable skills and memory across sessions",
+      "items": [
+        {
+          "source": "github",
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "zh": "作者从日常工程目录抽出的一组小技能，强调可改、可组合，而不是接管全流程。",
+          "en": "Small, swappable agent skills taken from a working engineer's setup, meant to stay under your control.",
+          "stars": 339653,
+          "gain": 1099
+        },
+        {
+          "source": "github",
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "zh": "Anthropic 公开的 Agent Skills 实现，用文件夹教 Claude 按固定步骤做专项任务。",
+          "en": "Anthropic's public skill folders that Claude loads for repeatable, specialized work.",
+          "stars": 204441,
+          "gain": 433
+        },
+        {
+          "source": "github",
+          "name": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "zh": "把各会话中的操作压缩后写回，供 Claude Code、Codex 等下次接着用。",
+          "en": "Captures an agent's session, compresses it, and feeds the useful bits into later runs across several coding agents.",
+          "stars": 121773,
+          "gain": 194
+        },
+        {
+          "source": "github",
+          "name": "JamesDimachkie/make-the-film",
+          "url": "https://github.com/JamesDimachkie/make-the-film",
+          "zh": "面向编程代理的短片技能，按简报做同步画面与声音。",
+          "en": "A skill that has coding agents produce short films with picture and sound kept on the same clock.",
+          "stars": 511,
+          "gain": 124
+        }
+      ]
+    },
+    {
+      "title": "团队编排、配置切换与会议录音",
+      "titleEn": "Team orchestration, provider switching, and huddle notes",
+      "items": [
+        {
+          "source": "github",
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "zh": "开源的工作台，用来给一组智能体分目标、盯进度和费用。",
+          "en": "An open-source console for assigning goals to a team of agents and watching work and spend in one place.",
+          "stars": 119540,
+          "gain": 328
+        },
+        {
+          "source": "github",
+          "name": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "zh": "桌面里集中切换 Claude Code、Codex 等的接口、MCP 与技能配置。",
+          "en": "A desktop manager to switch providers and keep MCP, skills, and prompts in one place for several coding agents.",
+          "stars": 159205,
+          "gain": 220
+        },
+        {
+          "source": "github",
+          "name": "WhiteBr1ck/agy-powertools",
+          "url": "https://github.com/WhiteBr1ck/agy-powertools",
+          "zh": "给 Antigravity 2.0 做原生界面增强，含汉化、上下文监控、会话分支和本地用量。",
+          "en": "A native add-on for Antigravity 2.0 with localization, context meters, session branches, and a local usage panel.",
+          "stars": 4665,
+          "gain": 358
+        },
+        {
+          "source": "producthunt",
+          "name": "Chrupio",
+          "url": "https://www.producthunt.com/products/chrupio",
+          "zh": "录制 Slack 语音会议、区分说话人，并跑在 Claude Code 上。",
+          "en": "Slack huddle recording with speaker awareness, backed by Claude Code."
+        }
+      ]
+    }
+  ]
+}
