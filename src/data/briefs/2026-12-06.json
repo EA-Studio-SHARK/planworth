@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-06",
+  "days": 1,
+  "headline": "Blender MCP 插件当日星标大涨，编程代理可直接改三维场景；审美技能、代码图谱和会话蒸馏也挤进 Claude Code 工作流。",
+  "headlineEn": "A Blender MCP addon posted the day's largest GitHub gain as agents edit 3D scenes; taste skills, codebase graphs, and session distillation joined coding-agent workflows.",
+  "lead": {
+    "source": "github",
+    "name": "okimesem1983/blender-ai-mcp-addon",
+    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "zh": "内置可视化对话与 MCP 服务，可检视场景、建物体、改材质并执行多步工作流。",
+    "en": "A visual chat workspace and built-in MCP server so Claude, ChatGPT, Gemini, or Ollama can inspect a Blender scene, create objects, edit materials, and run multi-step workflows.",
+    "stars": 1082,
+    "gain": 711,
+    "why": "候选里当日涨幅最高。内置对话与 MCP，可把创意简报落成检视场景、建物体和改材质，并接上 Claude、ChatGPT 与本地模型。",
+    "whyEn": "Highest star gain among today's GitHub candidates. Agents can inspect the viewport, place objects, and assign materials without leaving Blender, talking through Claude, ChatGPT, or a local model."
+  },
+  "sections": [
+    {
+      "title": "纸艺场景、三维视觉与人机共用剪辑",
+      "titleEn": "Papercraft scenes, 3D vision, and editors shared with agents",
+      "items": [
+        {
+          "source": "github",
+          "name": "xikhar/papercraft",
+          "url": "https://github.com/xikhar/papercraft",
+          "zh": "代理技能，用立体贺卡式剪纸风格做游戏、互动场景、网页和动画。",
+          "en": "A skill that aims games, interactive scenes, pages, and motion at a photographed pop-up paper look, with hinged cardstock and a tilt-shift view.",
+          "stars": 3091,
+          "gain": 174
+        },
+        {
+          "source": "producthunt",
+          "name": "Molmo 3",
+          "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+          "zh": "开源 4B 与 8B 视觉语言模型，并带三维接地。",
+          "en": "Public 4B and 8B vision-language weights that include 3D grounding."
+        },
+        {
+          "source": "producthunt",
+          "name": "Excalideo",
+          "url": "https://www.producthunt.com/products/excalideo",
+          "zh": "人类与 AI 代理都能用的视频编辑器。",
+          "en": "A video editor built for people and for AI agents to share."
+        }
+      ]
+    },
+    {
+      "title": "审美验收、代码图谱与会话蒸馏",
+      "titleEn": "Art direction, codebase graphs, and distilled sessions",
+      "items": [
+        {
+          "source": "github",
+          "name": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "zh": "给编程代理加艺术指导、参考图和浏览器验收，少出套模板页面。",
+          "en": "Skills that add art direction, reference stills, and a browser check so coding agents ship fewer generic pages.",
+          "stars": 126023,
+          "gain": 371
+        },
+        {
+          "source": "github",
+          "name": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "zh": "把代码、文档、SQL 和配置做成可查询图谱，本地 AST 解析，边都可解释，不用向量库。",
+          "en": "Parses a repo plus docs, SQL, and configs into a local queryable graph for Claude Code, Cursor, Codex, and Gemini CLI, with explained edges and no vector database.",
+          "stars": 157454,
+          "gain": 314
+        },
+        {
+          "source": "github",
+          "name": "sybil-solutions/skill-distill",
+          "url": "https://github.com/sybil-solutions/skill-distill",
+          "zh": "把一次顺利的 Claude Code 或 Codex 会话蒸馏成开源权重模型可复现的技能。",
+          "en": "Turn a successful Claude Code or Codex session into a skill that an open-weight student agent can follow to reproduce the same task.",
+          "stars": 1281,
+          "gain": 100
+        }
+      ]
+    },
+    {
+      "title": "更短的代理输出与带证据的审查",
+      "titleEn": "Shorter agent output and evidence-backed review",
+      "items": [
+        {
+          "source": "github",
+          "name": "JuliusBrussee/caveman",
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "zh": "官方 README 称同等模型下每道已解任务花费低于 Codex，并以技能和本地代理缩短回答。",
+          "en": "Skill plus local proxy that shortens replies and tool output while keeping the original recoverable. README claims lower cost per solved Terminal-Bench task than Codex on the same model.",
+          "stars": 125101,
+          "gain": 171
+        },
+        {
+          "source": "github",
+          "name": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "zh": "审查代理写出的 diff，拦危险命令，并用浏览器做验收，让 PR 自带证据。",
+          "en": "Catches blocking bugs, stops destructive commands, and runs browser QA so agent PRs carry their own evidence in Claude Code and similar tools.",
+          "stars": 142618,
+          "gain": 89
+        }
+      ]
+    },
+    {
+      "title": "代理占机锁屏、多 Claude 账号与桌面猫",
+      "titleEn": "Lock the Mac while agents run, extra Claude logins, a desktop cat",
+      "items": [
+        {
+          "source": "producthunt",
+          "name": "Little Guard",
+          "url": "https://www.producthunt.com/products/little-guard",
+          "zh": "让代理继续跑，有人碰 Mac 就锁屏。",
+          "en": "Keep agents working in the background, and lock the Mac if a person touches it."
+        },
+        {
+          "source": "producthunt",
+          "name": "Personae",
+          "url": "https://www.producthunt.com/products/personae-4",
+          "zh": "同时登录并使用多个 Claude 账号。",
+          "en": "Keep several Claude logins active together."
+        },
+        {
+          "source": "github",
+          "name": "qianyiai/KuroCat",
+          "url": "https://github.com/qianyiai/KuroCat",
+          "zh": "桌面打字猫兼 AI 伴侣，可显示代理任务进度，并提供 MCP。",
+          "en": "An open desktop typing cat that doubles as an AI companion, with MCP support and a live view of agent task progress.",
+          "stars": 2880,
+          "gain": 179
+        }
+      ]
+    }
+  ]
+}
