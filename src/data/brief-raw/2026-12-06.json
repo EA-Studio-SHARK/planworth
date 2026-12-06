@@ -1,0 +1,969 @@
+{
+  "date": "2026-12-06",
+  "baselineDate": "2026-12-05",
+  "days": 1,
+  "repos": [
+    {
+      "owner": "wrong-nebula",
+      "repo": "forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "stars": 9981,
+      "createdAt": "2026-12-02",
+      "isNew": true,
+      "gain": 2044
+    },
+    {
+      "owner": "openai",
+      "repo": "mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "language": "Rust",
+      "stars": 1802,
+      "createdAt": "2026-12-01",
+      "isNew": true,
+      "gain": 1802
+    },
+    {
+      "owner": "stablyai",
+      "repo": "orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 158468,
+      "createdAt": "2026-03-17",
+      "isNew": false,
+      "gain": 1790
+    },
+    {
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 134938,
+      "createdAt": "2026-03-31",
+      "isNew": false,
+      "gain": 1361
+    },
+    {
+      "owner": "mattpocock",
+      "repo": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 340583,
+      "createdAt": "2026-02-03",
+      "isNew": false,
+      "gain": 930
+    },
+    {
+      "owner": "microsoft",
+      "repo": "FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "language": "Python",
+      "stars": 2592,
+      "createdAt": "2026-11-17",
+      "isNew": true,
+      "gain": 829
+    },
+    {
+      "owner": "rinbayconra1977",
+      "repo": "mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "language": null,
+      "stars": 1095,
+      "createdAt": "2026-12-04",
+      "isNew": true,
+      "gain": 718
+    },
+    {
+      "owner": "okimesem1983",
+      "repo": "blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "language": null,
+      "stars": 1082,
+      "createdAt": "2026-12-04",
+      "isNew": true,
+      "gain": 711
+    },
+    {
+      "owner": "affaan-m",
+      "repo": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "stars": 317198,
+      "createdAt": "2026-01-18",
+      "isNew": false,
+      "gain": 555
+    },
+    {
+      "owner": "DietrichGebert",
+      "repo": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 205478,
+      "createdAt": "2026-06-12",
+      "isNew": false,
+      "gain": 541
+    },
+    {
+      "owner": "obra",
+      "repo": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 333385,
+      "createdAt": "2025-10-09",
+      "isNew": false,
+      "gain": 501
+    },
+    {
+      "owner": "pbakaus",
+      "repo": "impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": 122586,
+      "createdAt": "2025-11-16",
+      "isNew": false,
+      "gain": 475
+    },
+    {
+      "owner": "matheusmongarde",
+      "repo": "zapflow",
+      "url": "https://github.com/matheusmongarde/zapflow",
+      "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+      "language": "JavaScript",
+      "stars": 388,
+      "createdAt": "2026-12-02",
+      "isNew": true,
+      "gain": 388
+    },
+    {
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 217283,
+      "createdAt": "2024-04-15",
+      "isNew": false,
+      "gain": 383
+    },
+    {
+      "owner": "Leonxlnx",
+      "repo": "taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "language": "JavaScript",
+      "stars": 126023,
+      "createdAt": "2026-02-19",
+      "isNew": false,
+      "gain": 371
+    },
+    {
+      "owner": "anthropics",
+      "repo": "skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 204810,
+      "createdAt": "2025-09-22",
+      "isNew": false,
+      "gain": 369
+    },
+    {
+      "owner": "ggml-org",
+      "repo": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": 137678,
+      "createdAt": "2023-03-10",
+      "isNew": false,
+      "gain": 359
+    },
+    {
+      "owner": "erkamyaman",
+      "repo": "rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "language": "Rust",
+      "stars": 14428,
+      "createdAt": "2026-11-16",
+      "isNew": true,
+      "gain": 354
+    },
+    {
+      "owner": "Graphify-Labs",
+      "repo": "graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "language": "Python",
+      "stars": 157454,
+      "createdAt": "2026-04-03",
+      "isNew": false,
+      "gain": 314
+    },
+    {
+      "owner": "alesha-pro",
+      "repo": "llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "language": "Assembly",
+      "stars": 6152,
+      "createdAt": "2026-11-25",
+      "isNew": true,
+      "gain": 290
+    },
+    {
+      "owner": "TauricResearch",
+      "repo": "TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": 125471,
+      "createdAt": "2024-12-28",
+      "isNew": false,
+      "gain": 268
+    },
+    {
+      "owner": "paperclipai",
+      "repo": "paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "language": "TypeScript",
+      "stars": 119767,
+      "createdAt": "2026-03-02",
+      "isNew": false,
+      "gain": 227
+    },
+    {
+      "owner": "Panniantong",
+      "repo": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 117436,
+      "createdAt": "2026-02-24",
+      "isNew": false,
+      "gain": 212
+    },
+    {
+      "owner": "DeadInternetStudios",
+      "repo": "100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "language": "JavaScript",
+      "stars": 4500,
+      "createdAt": "2026-11-23",
+      "isNew": true,
+      "gain": 208
+    },
+    {
+      "owner": "addyosmani",
+      "repo": "agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "language": "JavaScript",
+      "stars": 122899,
+      "createdAt": "2026-02-15",
+      "isNew": false,
+      "gain": 206
+    },
+    {
+      "owner": "pierridotite",
+      "repo": "mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "language": "Python",
+      "stars": 3717,
+      "createdAt": "2026-11-16",
+      "isNew": true,
+      "gain": 193
+    },
+    {
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 268576,
+      "createdAt": "2025-07-22",
+      "isNew": false,
+      "gain": 184
+    },
+    {
+      "owner": "EL4CTEO",
+      "repo": "fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "language": "Rust",
+      "stars": 6674,
+      "createdAt": "2026-11-21",
+      "isNew": true,
+      "gain": 182
+    },
+    {
+      "owner": "anomalyco",
+      "repo": "opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "The open source coding agent.",
+      "language": "TypeScript",
+      "stars": 231263,
+      "createdAt": "2025-04-30",
+      "isNew": false,
+      "gain": 180
+    },
+    {
+      "owner": "qianyiai",
+      "repo": "KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+      "language": "Rust",
+      "stars": 2880,
+      "createdAt": "2026-11-21",
+      "isNew": true,
+      "gain": 179
+    },
+    {
+      "owner": "INK-Q",
+      "repo": "agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "language": "TypeScript",
+      "stars": 4197,
+      "createdAt": "2026-11-19",
+      "isNew": true,
+      "gain": 177
+    },
+    {
+      "owner": "xikhar",
+      "repo": "papercraft",
+      "url": "https://github.com/xikhar/papercraft",
+      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "language": "JavaScript",
+      "stars": 3091,
+      "createdAt": "2026-11-21",
+      "isNew": true,
+      "gain": 174
+    },
+    {
+      "owner": "JuliusBrussee",
+      "repo": "caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "stars": 125101,
+      "createdAt": "2026-04-04",
+      "isNew": false,
+      "gain": 171
+    },
+    {
+      "owner": "nexu-io",
+      "repo": "opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "language": "TypeScript",
+      "stars": 5659,
+      "createdAt": "2026-11-25",
+      "isNew": true,
+      "gain": 167
+    },
+    {
+      "owner": "WhiteBr1ck",
+      "repo": "agy-powertools",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+      "language": "JavaScript",
+      "stars": 4815,
+      "createdAt": "2026-11-16",
+      "isNew": true,
+      "gain": 150
+    },
+    {
+      "owner": "harry0703",
+      "repo": "MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "language": "Python",
+      "stars": 147728,
+      "createdAt": "2024-03-11",
+      "isNew": false,
+      "gain": 150
+    },
+    {
+      "owner": "farion1231",
+      "repo": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "language": "Rust",
+      "stars": 159349,
+      "createdAt": "2025-08-04",
+      "isNew": false,
+      "gain": 144
+    },
+    {
+      "owner": "earendil-works",
+      "repo": "pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars": 125782,
+      "createdAt": "2025-08-09",
+      "isNew": false,
+      "gain": 141
+    },
+    {
+      "owner": "ollama",
+      "repo": "ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "stars": 189280,
+      "createdAt": "2023-06-26",
+      "isNew": false,
+      "gain": 138
+    },
+    {
+      "owner": "msitarzewski",
+      "repo": "agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "language": "Shell",
+      "stars": 173271,
+      "createdAt": "2025-10-13",
+      "isNew": false,
+      "gain": 125
+    },
+    {
+      "owner": "gary23w",
+      "repo": "f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
+      "stars": 4703,
+      "createdAt": "2026-11-26",
+      "isNew": true,
+      "gain": 122
+    },
+    {
+      "owner": "thedotmack",
+      "repo": "claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "language": "TypeScript",
+      "stars": 121888,
+      "createdAt": "2025-08-31",
+      "isNew": false,
+      "gain": 115
+    },
+    {
+      "owner": "nexu-io",
+      "repo": "open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "language": "TypeScript",
+      "stars": 111186,
+      "createdAt": "2026-04-28",
+      "isNew": false,
+      "gain": 113
+    },
+    {
+      "owner": "NebuSec",
+      "repo": "ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "description": "Honeypots that hack the hacking agent back",
+      "language": "Python",
+      "stars": 895,
+      "createdAt": "2026-11-30",
+      "isNew": true,
+      "gain": 108
+    },
+    {
+      "owner": "Belluxx",
+      "repo": "sharp-search",
+      "url": "https://github.com/Belluxx/sharp-search",
+      "description": "Search MCP that passes bot checks. No browser, no API keys.",
+      "language": "Python",
+      "stars": 730,
+      "createdAt": "2026-11-25",
+      "isNew": true,
+      "gain": 107
+    },
+    {
+      "owner": "anthropics",
+      "repo": "claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "stars": 158249,
+      "createdAt": "2025-02-22",
+      "isNew": false,
+      "gain": 106
+    },
+    {
+      "owner": "Shubhamsaboo",
+      "repo": "awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "language": "Python",
+      "stars": 147006,
+      "createdAt": "2024-04-29",
+      "isNew": false,
+      "gain": 106
+    },
+    {
+      "owner": "sybil-solutions",
+      "repo": "skill-distill",
+      "url": "https://github.com/sybil-solutions/skill-distill",
+      "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+      "language": "Python",
+      "stars": 1281,
+      "createdAt": "2026-11-21",
+      "isNew": true,
+      "gain": 100
+    },
+    {
+      "owner": "garrytan",
+      "repo": "gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "language": "TypeScript",
+      "stars": 142618,
+      "createdAt": "2026-03-11",
+      "isNew": false,
+      "gain": 89
+    },
+    {
+      "owner": "openai",
+      "repo": "codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal",
+      "language": "Rust",
+      "stars": 137430,
+      "createdAt": "2025-04-13",
+      "isNew": false,
+      "gain": 82
+    },
+    {
+      "owner": "sol1560",
+      "repo": "Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "language": "Rust",
+      "stars": 2034,
+      "createdAt": "2026-11-26",
+      "isNew": true,
+      "gain": 78
+    },
+    {
+      "owner": "JamesDimachkie",
+      "repo": "make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "language": null,
+      "stars": 587,
+      "createdAt": "2026-11-29",
+      "isNew": true,
+      "gain": 76
+    },
+    {
+      "owner": "sherwinvishesh",
+      "repo": "clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "language": "TypeScript",
+      "stars": 962,
+      "createdAt": "2026-11-26",
+      "isNew": true,
+      "gain": 75
+    },
+    {
+      "owner": "open-webui",
+      "repo": "open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "language": "Svelte",
+      "stars": 160327,
+      "createdAt": "2023-10-06",
+      "isNew": false,
+      "gain": 74
+    },
+    {
+      "owner": "browser-use",
+      "repo": "browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Browser Use: open source browser agent infrastructure",
+      "language": "Python",
+      "stars": 122838,
+      "createdAt": "2024-10-31",
+      "isNew": false,
+      "gain": 71
+    },
+    {
+      "owner": "xuliang2024",
+      "repo": "wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "language": "Python",
+      "stars": 505,
+      "createdAt": "2026-11-30",
+      "isNew": true,
+      "gain": 59
+    },
+    {
+      "owner": "scrolltide",
+      "repo": "ai-studio-skill",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+      "language": "JavaScript",
+      "stars": 655,
+      "createdAt": "2026-11-23",
+      "isNew": true,
+      "gain": 54
+    },
+    {
+      "owner": "Tasihi89",
+      "repo": "vibe-learning",
+      "url": "https://github.com/Tasihi89/vibe-learning",
+      "description": "问一句，AI 边讲边画一张图讲给你听。在你自己的 Mac 上运行，用你自己的 Claude Code。",
+      "language": "HTML",
+      "stars": 682,
+      "createdAt": "2026-11-18",
+      "isNew": true,
+      "gain": 51
+    },
+    {
+      "owner": "itsthecsguy",
+      "repo": "ratchet",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "language": "Rust",
+      "stars": 443,
+      "createdAt": "2026-11-28",
+      "isNew": true,
+      "gain": 50
+    },
+    {
+      "owner": "langgenius",
+      "repo": "dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "language": "Python",
+      "stars": 162480,
+      "createdAt": "2023-04-12",
+      "isNew": false,
+      "gain": 47
+    }
+  ],
+  "launches": [
+    {
+      "name": "CybeDefend Open Source",
+      "tagline": "The open source Snyk alternative your coding agent runs",
+      "url": "https://www.producthunt.com/products/cybedefend",
+      "publishedAt": "2026-11-09"
+    },
+    {
+      "name": "still.boom",
+      "tagline": "Apple Music on a cassette deck you can flip",
+      "url": "https://www.producthunt.com/products/still-boom",
+      "publishedAt": "2026-11-23"
+    },
+    {
+      "name": "Deskora",
+      "tagline": "Animated seasonal effects over your Mac desktop",
+      "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Little Guard",
+      "tagline": "Leave agents running and lock it if someone touches your Mac",
+      "url": "https://www.producthunt.com/products/little-guard",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Marsell",
+      "tagline": "Content, marketing and sales on autopilot",
+      "url": "https://www.producthunt.com/products/marsell",
+      "publishedAt": "2026-10-26"
+    },
+    {
+      "name": "ccdeck",
+      "tagline": "Credit card comparison sourced directly from provider terms",
+      "url": "https://www.producthunt.com/products/ccdeck",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "name": "Automono",
+      "tagline": "A black & white print of every iPhone photo, automatically",
+      "url": "https://www.producthunt.com/products/automono",
+      "publishedAt": "2026-11-18"
+    },
+    {
+      "name": "SHOTCOUNT",
+      "tagline": "AI that counts every basketball shot, live, from your phone",
+      "url": "https://www.producthunt.com/products/shotcount",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "name": "Notion Notetaker",
+      "tagline": "Meeting memory for you, your team and your AI agents",
+      "url": "https://www.producthunt.com/products/notion",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "name": "Catchy 2.0",
+      "tagline": "The Pomodoro timer for Figma that turns focus into Pokémon",
+      "url": "https://www.producthunt.com/products/catchy",
+      "publishedAt": "2026-11-22"
+    },
+    {
+      "name": "AsoX",
+      "tagline": "ASO with Apple Ads data for indie iOS & Android developers",
+      "url": "https://www.producthunt.com/products/asox",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "name": "Hannes Free Music Tools",
+      "tagline": "8 instant Rust-WASM browser music tools",
+      "url": "https://www.producthunt.com/products/hannes-free-music-tools",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "name": "ROOTKey MCP",
+      "tagline": "Connect any AI assistant to ROOTKey, with your permissions",
+      "url": "https://www.producthunt.com/products/rootkey-mcp",
+      "publishedAt": "2026-11-04"
+    },
+    {
+      "name": "Molmo 3",
+      "tagline": "Open 4B/8B vision-language models with 3D grounding",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Personae",
+      "tagline": "Run multiple Claude accounts at once",
+      "url": "https://www.producthunt.com/products/personae-4",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Quantum Guard for Mac",
+      "tagline": "Find and fix the post-quantum gaps on your Mac",
+      "url": "https://www.producthunt.com/products/quantum-guard-for-mac",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "name": "Backup Atlas",
+      "tagline": "Menu-bar companion for Apple's Time Machine",
+      "url": "https://www.producthunt.com/products/backup-atlas",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "name": "posy",
+      "tagline": "Say how you feel, and posy grows the flowers that say it",
+      "url": "https://www.producthunt.com/products/posy-3",
+      "publishedAt": "2026-11-21"
+    },
+    {
+      "name": "Burrow for Mac",
+      "tagline": "Finder meets Notion, on your own files",
+      "url": "https://www.producthunt.com/products/burrow-for-mac-2",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "name": "Excalideo",
+      "tagline": "The video editor for humans and AI agents",
+      "url": "https://www.producthunt.com/products/excalideo",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "name": "DockDoor Pro",
+      "tagline": "A Mac Dock with window previews, on every display",
+      "url": "https://www.producthunt.com/products/dockdoor-pro",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "name": "Naksa",
+      "tagline": "Free self-hostable PDF signing, whiteboard & diagram studio",
+      "url": "https://www.producthunt.com/products/naksa",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "name": "Toat",
+      "tagline": "AI assistant with its own phone, so you can put yours down",
+      "url": "https://www.producthunt.com/products/toat",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "name": "Wispr Flow Canto-2",
+      "tagline": "Wispr Flow's new speech model, 10x bigger than Canto-1",
+      "url": "https://www.producthunt.com/products/wisprflow",
+      "publishedAt": "2026-11-24"
+    },
+    {
+      "name": "Clipjack",
+      "tagline": "Turn GTA VI streams into clips people replay",
+      "url": "https://www.producthunt.com/products/clipjack",
+      "publishedAt": "2026-11-18"
+    },
+    {
+      "name": "Furl",
+      "tagline": "Get back the space your dev tools and AI agents left behind",
+      "url": "https://www.producthunt.com/products/furl",
+      "publishedAt": "2026-11-19"
+    },
+    {
+      "name": "Writer Mode",
+      "tagline": "A calm, accessible workspace for writing, research & AI",
+      "url": "https://www.producthunt.com/products/writer-mode",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "arewepostquantum.com",
+      "tagline": "Check if your website uses post-quantum TLS",
+      "url": "https://www.producthunt.com/products/polylane",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Lineage",
+      "tagline": "git log --graph for research papers",
+      "url": "https://www.producthunt.com/products/lineage-4",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "name": "SoduWork",
+      "tagline": "AI that works for every role",
+      "url": "https://www.producthunt.com/products/soduwork",
+      "publishedAt": "2026-11-03"
+    },
+    {
+      "name": "finerd split",
+      "tagline": "An AI agent for splitting expenses in your group chat",
+      "url": "https://www.producthunt.com/products/finerd-split",
+      "publishedAt": "2026-11-27"
+    },
+    {
+      "name": "Zeniscan",
+      "tagline": "Accessibility risk scan & AI agent readiness, in 5 minutes",
+      "url": "https://www.producthunt.com/products/zeniscan",
+      "publishedAt": "2026-11-27"
+    },
+    {
+      "name": "Pictory",
+      "tagline": "Make complete videos in Pictory, Claude, or ChatGPT",
+      "url": "https://www.producthunt.com/products/pictory",
+      "publishedAt": "2026-11-27"
+    },
+    {
+      "name": "Google Search Console AI Insights",
+      "tagline": "Track your website's visibility in Google AI Search",
+      "url": "https://www.producthunt.com/products/google",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "name": "Deeta",
+      "tagline": "Remembers what you need to know about your contacts",
+      "url": "https://www.producthunt.com/products/deeta",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Doodle 1.0 for Windows",
+      "tagline": "Talk into any app, get meeting notes, grow new skills",
+      "url": "https://www.producthunt.com/products/doodle-5",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Daymoon",
+      "tagline": "Can ChatGPT read your docs? Find out and fix what it can't",
+      "url": "https://www.producthunt.com/products/daymoon",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "AI Mobile Testing",
+      "tagline": "QA agents test and verify your app before every release",
+      "url": "https://www.producthunt.com/products/qa-tech",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "name": "MiniMax M4",
+      "tagline": "Scaling intelligence under compute constraints",
+      "url": "https://www.producthunt.com/products/minimax",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Otari by Mozilla AI",
+      "tagline": "Every model and tool your agents need",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "publishedAt": "2026-07-02"
+    },
+    {
+      "name": "Notchy",
+      "tagline": "The notch Windows never had. Now it talks back.",
+      "url": "https://www.producthunt.com/products/notchy-2",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Laravel Rust",
+      "tagline": "Laravel's full-stack framework, reimagined in Rust",
+      "url": "https://www.producthunt.com/products/laravel-framework",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "name": "Glen",
+      "tagline": "A shared memory for all your companies agents.",
+      "url": "https://www.producthunt.com/products/glen",
+      "publishedAt": "2026-11-04"
+    },
+    {
+      "name": "NotchOne",
+      "tagline": "Claude Code and Codex, living in your notch",
+      "url": "https://www.producthunt.com/products/notchone",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "name": "Capies",
+      "tagline": "Your desktop companion for a smoother workflow",
+      "url": "https://www.producthunt.com/products/capies",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Netclicker",
+      "tagline": "Turn your phone into a streaming remote for your computer",
+      "url": "https://www.producthunt.com/products/netclicker",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Mikama for Stripe",
+      "tagline": "Turn your Stripe Dashboard into a full set of books",
+      "url": "https://www.producthunt.com/products/mikama-for-stripe",
+      "publishedAt": "2026-11-04"
+    },
+    {
+      "name": "MAI Transcribe 2.5",
+      "tagline": "Speech-to-text for 65 languages at $0.10 per audio hour",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "Ripply Notes",
+      "tagline": "Sticky notes for your ChatGPT, Claude and Gemini chats",
+      "url": "https://www.producthunt.com/products/ripply-notes",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "name": "sploithound",
+      "tagline": "Spot fake exploits and hidden malware in GitHub repos",
+      "url": "https://www.producthunt.com/products/sploithound",
+      "publishedAt": "2026-11-30"
+    }
+  ]
+}
