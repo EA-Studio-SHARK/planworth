@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-07",
+  "days": 1,
+  "headline": "把品牌 DESIGN.md 放进仓库，编程代理就能按同一套视觉语言生成界面。OpenAI 同时把 MCP 挂成只读文件系统。",
+  "headlineEn": "Drop a brand DESIGN.md into the repo so coding agents can generate UI in that visual language. OpenAI also mounts MCP servers as a read-only filesystem.",
+  "lead": {
+    "source": "github",
+    "name": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "zh": "整理各品牌设计系统的 DESIGN.md，放进项目后让编程代理按同一套语言出界面。",
+    "en": "A curated set of brand DESIGN.md files. Put one in the project so coding agents generate UI that follows the same visual language.",
+    "stars": 135959,
+    "gain": 1021,
+    "why": "当天涨星最多的仓库面向每天用编程代理的人：用一份纯文本设计文档约束界面，而不是再导出 Figma 或写 JSON schema。",
+    "whyEn": "The day's largest star gain is for people who already live in coding agents: a plain-text design doc constrains UI, without Figma exports or JSON schemas."
+  },
+  "sections": [
+    {
+      "title": "MCP 挂盘、工程技能和少让代理出错",
+      "titleEn": "MCP mounts, engineering skills, and fewer agent mistakes",
+      "items": [
+        {
+          "source": "github",
+          "name": "openai/mcpfs",
+          "url": "https://github.com/openai/mcpfs",
+          "zh": "官方称这是开发者演示：把可信 MCP 挂成只读文件系统，用 Unix 工具打开资源。",
+          "en": "The project calls itself a developer demo: mount trusted MCP servers as a read-only filesystem and open resources with Unix tools.",
+          "stars": 2616,
+          "gain": 814
+        },
+        {
+          "source": "github",
+          "name": "addyosmani/agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "zh": "把资深工程里的流程、质量门和习惯打成技能包，让编程代理按阶段执行。",
+          "en": "Turns senior-engineer workflows and quality gates into skill packs that coding agents can follow phase by phase.",
+          "stars": 123105,
+          "gain": 206
+        },
+        {
+          "source": "producthunt",
+          "name": "PandaProbe",
+          "url": "https://www.producthunt.com/products/pandaprobe",
+          "zh": "产品介绍是帮助你的智能体少犯错。",
+          "en": "Positioned as a way to cut down on agent mistakes."
+        }
+      ]
+    },
+    {
+      "title": "热函数迁 Rust 与可旋转像素精灵",
+      "titleEn": "Hot-path Rust ports and rotatable pixel sprites",
+      "items": [
+        {
+          "source": "github",
+          "name": "EL4CTEO/fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "zh": "作者称不要整仓重写成 Rust，只把慢的约百分之五热函数交给编程代理改写并核对。",
+          "en": "The README argues against a full Rust rewrite and instead has your coding agent port only the slow slice, then checks it on recorded calls.",
+          "stars": 6835,
+          "gain": 161
+        },
+        {
+          "source": "github",
+          "name": "danielwh2/sprite-stacking",
+          "url": "https://github.com/danielwh2/sprite-stacking",
+          "zh": "代理技能：四张像素图视图叠成可旋转的伪三维精灵，适配多种编程代理。",
+          "en": "An agent skill that stacks four pixel-art views into sprites that look three-dimensional when spun.",
+          "stars": 1616,
+          "gain": 116
+        }
+      ]
+    },
+    {
+      "title": "本地推理与现代终端",
+      "titleEn": "Local inference and a modern terminal",
+      "items": [
+        {
+          "source": "github",
+          "name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "zh": "用 C/C++ 做大模型推理，目标是在各类硬件上少配置、可本地也可上云。",
+          "en": "Inference in C and C++ with an emphasis on little setup across many kinds of hardware, on a machine or in the cloud.",
+          "stars": 137966,
+          "gain": 288
+        },
+        {
+          "source": "producthunt",
+          "name": "Qwen4-35B-A3B",
+          "url": "https://www.producthunt.com/products/qwen3",
+          "zh": "产品页称这是面向本地环境的首个开权 Qwen4 模型。",
+          "en": "Listed as an open-weight Qwen4 model for running on your own machines, called the first of that series."
+        },
+        {
+          "source": "producthunt",
+          "name": "Rex by Superlogical",
+          "url": "https://www.producthunt.com/products/superlogical",
+          "zh": "产品页只说这是面向当下的现代终端。",
+          "en": "Presented as a modern terminal, with no other capabilities stated."
+        }
+      ]
+    },
+    {
+      "title": "开源编程代理与年度编码回顾",
+      "titleEn": "Open coding agents and a year-in-code recap",
+      "items": [
+        {
+          "source": "github",
+          "name": "anomalyco/opencode",
+          "url": "https://github.com/anomalyco/opencode",
+          "zh": "开源的 AI 编程代理，可用安装脚本或包管理器装到本机。",
+          "en": "An open-source coding agent you can install with a script or a package manager.",
+          "stars": 231447,
+          "gain": 184
+        },
+        {
+          "source": "github",
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "zh": "可扩展的智能体套件，带统一模型接口、循环、TUI 和编程代理命令行。",
+          "en": "An extensible harness: one API for models, an agent loop, a terminal UI, and a coding CLI.",
+          "stars": 125934,
+          "gain": 152
+        },
+        {
+          "source": "producthunt",
+          "name": "2026 Year in Code",
+          "url": "https://www.producthunt.com/products/2026-year-in-code",
+          "zh": "用 GitHub Wrapped 的形式汇总你这一年的编码记录。",
+          "en": "A wrapped-style summary of the code you shipped this year."
+        }
+      ]
+    }
+  ]
+}
