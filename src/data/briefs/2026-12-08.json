@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-08",
+  "days": 1,
+  "headline": "ECC 把技能、记忆和安全护栏接到 Claude Code 与 Cursor，Ponytail 按 README 称可少写约一半代码，Impeccable 则用审查拦住敷衍界面。",
+  "headlineEn": "ECC adds skills, memory and security rails to Claude Code and Cursor. Ponytail's README claims far less code, and Impeccable reviews UI before you ship.",
+  "lead": {
+    "source": "github",
+    "name": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "zh": "面向编程代理的套件，覆盖技能、记忆、安全，并适配 Claude Code、Codex、OpenCode 与 Cursor。",
+    "en": "A harness for coding agents that bundles skills, memory and security for Claude Code, Codex, OpenCode and Cursor.",
+    "stars": 318804,
+    "gain": 1026,
+    "why": "每天跑 Claude Code 或 Cursor 的人，缺的是可复用的技能、记忆和安全边界，而不是又一个聊天窗口。ECC 接到现有工具里，并强调只从官方仓库与 npm 包安装。",
+    "whyEn": "People who live in Claude Code or Cursor need reusable skills, memory and security bounds, not another chat window. ECC installs into those tools and insists on the official repo and npm packages."
+  },
+  "sections": [
+    {
+      "title": "少写代码并先做设计审查",
+      "titleEn": "Write less, then critique the UI",
+      "items": [
+        {
+          "source": "github",
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "zh": "作者称同一 Claude Code 代理在基准里少写约一半代码，高风险逻辑带测试升至百分之九十八。",
+          "en": "The author says the same Claude Code agent wrote about half as much code and covered more risky logic with tests.",
+          "stars": 206840,
+          "gain": 796
+        },
+        {
+          "source": "github",
+          "name": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "zh": "装进编程代理的设计用语，用 critique 与 audit 在发版前拦住敷衍界面。",
+          "en": "A design vocabulary for coding agents, with critique and audit passes meant to stop sloppy UI from shipping.",
+          "stars": 123741,
+          "gain": 641
+        },
+        {
+          "source": "github",
+          "name": "DeadInternetStudios/100x-engineer-skill",
+          "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+          "zh": "把提示拆成小块并做形式化校验的技能，作者是前 Cursor 工程师。",
+          "en": "A skill from a former Cursor engineer that splits a prompt into blocks and formally checks each one.",
+          "stars": 5368,
+          "gain": 494
+        },
+        {
+          "source": "producthunt",
+          "name": "HippO",
+          "url": "https://www.producthunt.com/products/hippo-3",
+          "zh": "手机里调用工作站上的 AI 编程代理。",
+          "en": "Reach the AI coding agents on your workstation from a phone."
+        }
+      ]
+    },
+    {
+      "title": "清理代理残骸并盯住攻击面",
+      "titleEn": "Clean agent leftovers and watch attacks",
+      "items": [
+        {
+          "source": "github",
+          "name": "sidharthrajaram/walle",
+          "url": "https://github.com/sidharthrajaram/walle",
+          "zh": "本地清掉 Claude Code 与 Codex 留下的快照、临时克隆和旧 worktree。",
+          "en": "A local cleaner for snapshots, temp clones and leftover worktrees from Claude Code and Codex.",
+          "stars": 542,
+          "gain": 220
+        },
+        {
+          "source": "github",
+          "name": "ThreatDefence/agentic-attack-detections",
+          "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+          "zh": "开源检测规则覆盖 ARTEX、Hermes Agent 等把入侵交给代理执行的框架。",
+          "en": "Open detection rules for frameworks that hand an intrusion to an AI agent, including ARTEX and Hermes Agent.",
+          "stars": 1446,
+          "gain": 129
+        },
+        {
+          "source": "producthunt",
+          "name": "Alesia",
+          "url": "https://www.producthunt.com/products/alesia",
+          "zh": "设备端防火墙，针对代理、数据与影子 AI。",
+          "en": "A firewall that runs on the device and targets agents, data and shadow AI."
+        }
+      ]
+    },
+    {
+      "title": "学习游戏、像素动画与视频广告",
+      "titleEn": "Learning games, pixel art and video ads",
+      "items": [
+        {
+          "source": "github",
+          "name": "HKUDS/Game-Anything",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "zh": "把想学的主题做成可重玩的交互游戏，用决策和即时反馈代替死记。",
+          "en": "Turns a topic you want to learn into a replayable game, so you practice by choosing and seeing what happens.",
+          "stars": 2944,
+          "gain": 2032
+        },
+        {
+          "source": "github",
+          "name": "xikhar/pixelcore",
+          "url": "https://github.com/xikhar/pixelcore",
+          "zh": "像素游戏与循环动画技能，从文字或草图构图，不依赖现成精灵表。",
+          "en": "An agent skill that composes pixel games and looped animation from words or sketches, without sprite sheets.",
+          "stars": 1644,
+          "gain": 702
+        },
+        {
+          "source": "producthunt",
+          "name": "Motn 2.0",
+          "url": "https://www.producthunt.com/products/motn-ai",
+          "zh": "在 Claude 与 ChatGPT 里做视频广告，再放到画布上修改。",
+          "en": "Build video ads inside Claude and ChatGPT, then adjust them on a canvas."
+        }
+      ]
+    }
+  ]
+}
