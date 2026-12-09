@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-09",
+  "days": 1,
+  "headline": "Orca 用你已有的 Claude Code 或 Codex 订阅在多端拉起机器人队列，今日星标增量居候选名单首位。",
+  "headlineEn": "Orca runs a bot fleet on the Claude Code or Codex plan you already pay for, and it posted the largest star gain on today's list.",
+  "lead": {
+    "source": "github",
+    "name": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "zh": "带着自己的 Claude Code 或 Codex 订阅，在桌面、手机和远程环境里调度一队机器人。",
+    "en": "Dispatch a bot fleet on the Claude Code or Codex subscription you already have, on desktop, mobile, or a remote runtime.",
+    "stars": 167479,
+    "gain": 2888,
+    "why": "今日候选里星标增量最高的仓库，核心不是新模型，而是把你已付费的编程代理变成可远程调度的机器人。从 Slack、Linear 或 GitHub 丢出修缺陷的请求，回来时是带测试的 pull request。",
+    "whyEn": "Among today's candidates it added the most stars, not with a new model but by turning a coding-agent subscription you already pay for into remotely dispatched bots. File a bug-fix request in Slack, Linear, or GitHub and return to a tested pull request."
+  },
+  "sections": [
+    {
+      "title": "多代理收件箱与工作编排",
+      "titleEn": "Inboxes and work orchestration for agent teams",
+      "items": [
+        {
+          "source": "producthunt",
+          "name": "Loopback Inbox",
+          "url": "https://www.producthunt.com/products/loopback-inbox",
+          "zh": "把你跑着的每个代理收进同一个收件箱。",
+          "en": "Collect every running agent into a single place to read replies."
+        },
+        {
+          "source": "github",
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "zh": "开源控制台，用来给一队工作代理分配目标并跟踪任务与成本。",
+          "en": "An open-source dashboard for assigning goals to a team of work agents and tracking tasks and cost.",
+          "stars": 120574,
+          "gain": 258
+        },
+        {
+          "source": "producthunt",
+          "name": "Exaflop by Luminal",
+          "url": "https://www.producthunt.com/products/exaflop-by-luminal",
+          "zh": "拉起一群会核对自己产出的编程代理。",
+          "en": "Start many coding agents and have them verify their own output."
+        },
+        {
+          "source": "github",
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "zh": "自称带学习闭环的代理，能从经验里生成技能，并跨会话积累对你的理解。",
+          "en": "An agent that, per the authors, writes skills from its own experience and carries a model of you across sessions.",
+          "stars": 269439,
+          "gain": 327
+        }
+      ]
+    },
+    {
+      "title": "可拆开改的 Agent Skills",
+      "titleEn": "Agent skills you can take apart and edit",
+      "items": [
+        {
+          "source": "github",
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "zh": "作者日常工程用的一小套可组合技能，刻意不把开发流程整段交给框架。",
+          "en": "Small, swappable skills from the author's daily engineering practice, not a process that takes over your repo.",
+          "stars": 343100,
+          "gain": 779
+        },
+        {
+          "source": "producthunt",
+          "name": "Yarkr",
+          "url": "https://www.producthunt.com/products/yarkr",
+          "zh": "浏览超过四十六万九千条技能、代理与 MCP 配置。",
+          "en": "A directory of skills, agents, and MCP configs, listed in the hundreds of thousands."
+        },
+        {
+          "source": "github",
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "zh": "用可组合技能和一段初始指令，让编程代理按既定软件开发方法推进。",
+          "en": "A software-development method for coding agents, delivered as composable skills plus bootstrap instructions.",
+          "stars": 335148,
+          "gain": 521
+        },
+        {
+          "source": "github",
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "zh": "官方用文件夹里的指令、脚本和资源，让 Claude 按可重复方式做专项任务。",
+          "en": "Anthropic's public skill packs: folders of instructions and scripts Claude loads for specialized, repeatable work.",
+          "stars": 206052,
+          "gain": 400
+        }
+      ]
+    },
+    {
+      "title": "记忆、网页来源与供应商切换",
+      "titleEn": "Memory, web sources, and provider switching",
+      "items": [
+        {
+          "source": "github",
+          "name": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "zh": "跨会话保存代理做过的事，压缩后再注入后续对话，兼容多种编程代理。",
+          "en": "Stores what your agent did, compresses it, and feeds the relevant bits into later sessions across several coding clients.",
+          "stars": 122283,
+          "gain": 110
+        },
+        {
+          "source": "producthunt",
+          "name": "Callhome by Casco",
+          "url": "https://www.producthunt.com/products/callhome-by-casco",
+          "zh": "不用离开编程代理就能测试 webhook。",
+          "en": "Hit webhook endpoints from inside the coding agent you already use."
+        },
+        {
+          "source": "github",
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "zh": "让代理检索并阅读网页，也可向其资料库 Alexandria 查询来源数据。",
+          "en": "Connects agents to web search and page reading, plus a library of source datasets called Alexandria.",
+          "stars": 218475,
+          "gain": 372
+        },
+        {
+          "source": "github",
+          "name": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "zh": "在桌面一键切换 Claude Code、Codex 等客户端的接口供应商，并集中管理 MCP 与 Skills。",
+          "en": "Switch API providers for Claude Code, Codex, and similar clients from a desktop app, and edit MCP and Skills in one place.",
+          "stars": 160026,
+          "gain": 220
+        }
+      ]
+    }
+  ]
+}
