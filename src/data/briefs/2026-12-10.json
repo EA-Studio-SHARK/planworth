@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-10",
+  "days": 1,
+  "headline": "给智能体准备的轻量三维建模引擎冲上热榜，Windows 命令加速与压缩回复技能一并出现。",
+  "headlineEn": "A compact 3D engine for agents climbs the board, with Windows command runners and shorter-reply skills close behind.",
+  "lead": {
+    "source": "github",
+    "name": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "zh": "纯 Rust 无头三维建模引擎，带命令行与 MCP，面向智能体替代无头 Blender。",
+    "en": "A pure-Rust headless 3D modeler with CLI and MCP, aimed at agents that would otherwise script Blender.",
+    "stars": 16552,
+    "gain": 2219,
+    "why": "仓库称本地二进制约一点七兆字节，用管道语言串联立方体、倒角与布尔，并带 MCP，让编程代理少碰无头 Blender。",
+    "whyEn": "The repo describes a roughly 1.7 MB native binary, a pipe language for solids and booleans, and MCP, so coding agents can model without a desktop Blender stack."
+  },
+  "sections": [
+    {
+      "title": "Windows 上的代理命令、审阅门禁与省 token",
+      "titleEn": "Agent commands on Windows, review gates, and token-saving",
+      "items": [
+        {
+          "source": "github",
+          "name": "QwinkleTee/fastsh",
+          "url": "https://github.com/QwinkleTee/fastsh",
+          "zh": "单文件 Rust 可执行程序，给 Windows 上的编程代理跑命令，并带网页提炼与 MCP。",
+          "en": "One Windows .exe for agent commands, page extraction, and an MCP server.",
+          "stars": 1770,
+          "gain": 813
+        },
+        {
+          "source": "github",
+          "name": "JuliusBrussee/caveman",
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "zh": "技能加本地代理，压缩编程助手的回复与工具输出，并声称可还原原文。",
+          "en": "A skill and local proxy that shortens agent replies and tool output while keeping the original text recoverable.",
+          "stars": 125940,
+          "gain": 253
+        },
+        {
+          "source": "github",
+          "name": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "zh": "审阅、浏览器验收与危险命令拦截，让代理的拉取请求自带证据。",
+          "en": "Review, in-browser QA, and a guard on destructive commands, then open a pull request that already includes the proof.",
+          "stars": 143234,
+          "gain": 264
+        },
+        {
+          "source": "producthunt",
+          "name": "baton",
+          "url": "https://www.producthunt.com/products/baton-10",
+          "zh": "一份 Claude 订阅用完之后，仍能继续写代码。",
+          "en": "Keeps coding going after a single Claude subscription is exhausted."
+        },
+        {
+          "source": "producthunt",
+          "name": "MiniMax Code",
+          "url": "https://www.producthunt.com/products/minimax",
+          "zh": "面向省 token 的编程框架与桌面代理。",
+          "en": "A desktop agent plus coding harness whose design goal is lower token use."
+        }
+      ]
+    },
+    {
+      "title": "代码知识图谱与页面审美技能",
+      "titleEn": "Code knowledge graphs and visual page skills",
+      "items": [
+        {
+          "source": "github",
+          "name": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "zh": "把代码库、文档、SQL 与配置打成可查询知识图谱，供 Claude Code 等本地解析，不靠向量库。",
+          "en": "Builds a local, queryable graph of code, docs, and schemas with AST parsing and no embedding index.",
+          "stars": 159291,
+          "gain": 515
+        },
+        {
+          "source": "github",
+          "name": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "zh": "给编程代理补上美术方向、参考图和浏览器验收，减少千篇一律的页面。",
+          "en": "Steers coding agents with art direction and reference shots, then checks the page in a browser.",
+          "stars": 127787,
+          "gain": 471
+        },
+        {
+          "source": "github",
+          "name": "xikhar/papercraft",
+          "url": "https://github.com/xikhar/papercraft",
+          "zh": "教代理用立体贺卡式剪纸风格做游戏、互动场景和网页动画。",
+          "en": "A skill for games, scenes, pages, and motion that look like hinged paper pop-ups.",
+          "stars": 4175,
+          "gain": 239
+        },
+        {
+          "source": "github",
+          "name": "scrolltide/ai-studio-skill",
+          "url": "https://github.com/scrolltide/ai-studio-skill",
+          "zh": "免费 Claude 技能，用来做随滚动推进的页面、视差和自绘路径。",
+          "en": "A Claude skill that builds scroll-driven pages, layered depth, and paths that draw as you move.",
+          "stars": 1072,
+          "gain": 290
+        }
+      ]
+    },
+    {
+      "title": "夜间花掉额度与二进制解读",
+      "titleEn": "Spending leftover quota overnight and reading binaries",
+      "items": [
+        {
+          "source": "github",
+          "name": "erkamyaman/sleepytoken",
+          "url": "https://github.com/erkamyaman/sleepytoken",
+          "zh": "在你睡觉时花掉未用完的模型额度，把笔记里的想法做成项目。",
+          "en": "Overnight, it spends unused model quota by reading your notes and having agents build the leftover ideas.",
+          "stars": 617,
+          "gain": 316
+        },
+        {
+          "source": "github",
+          "name": "sai2fast/zword",
+          "url": "https://github.com/sai2fast/zword",
+          "zh": "逆向引擎面向智能体，反编译二进制并由原始字节支撑每条结论。",
+          "en": "Points agents at executables and returns decompiled functions with byte-level evidence for each claim.",
+          "stars": 1977,
+          "gain": 474
+        }
+      ]
+    }
+  ]
+}
