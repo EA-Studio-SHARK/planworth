@@ -7,5 +7,5 @@
     "not_found_handling": "single-page-application",
     "html_handling": "drop-trailing-slash"
   },
-  "routes": [{ "pattern": "app.exploreai.chat", "custom_domain": true }]
+  "routes": [{ "pattern": "exploreai.chat", "custom_domain": true }]
 }

@@ -2,7 +2,7 @@ import { articleById, articleFaq } from "./data/articles";
 import { briefByDate } from "./data/briefs";
 import pages from "./seo/pages.json";
 
-export const SITE_ORIGIN = "https://app.exploreai.chat";
+export const SITE_ORIGIN = "https://exploreai.chat";
 export const SITE_NAME = "ExploreAI";
 export const OG_IMAGE = `${SITE_ORIGIN}/og.png`;
 

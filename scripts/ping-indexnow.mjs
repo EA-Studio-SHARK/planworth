@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import { today } from "./brief-lib.mjs";
 
-const ORIGIN = "https://app.exploreai.chat";
+const ORIGIN = "https://exploreai.chat";
 const KEY = "7101fe2779297759413b522fde0ddf2c";
 const date = process.argv[2] ?? today();
 const fromSitemap = fs.existsSync("dist/sitemap.xml")
@@ -24,7 +24,7 @@ const res = await fetch("https://api.indexnow.org/indexnow", {
   method: "POST",
   headers: { "Content-Type": "application/json; charset=utf-8" },
   body: JSON.stringify({
-    host: "app.exploreai.chat",
+    host: "exploreai.chat",
     key: KEY,
     keyLocation: `${ORIGIN}/${KEY}.txt`,
     urlList: urls,

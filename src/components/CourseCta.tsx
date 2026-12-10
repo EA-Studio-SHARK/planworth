@@ -1,7 +1,7 @@
 import { ArrowUpRight } from "@phosphor-icons/react";
 import { usePrefs } from "../context/Prefs";
 
-const COURSE_URL = "https://www.exploreai.chat";
+const COURSE_URL = "https://app.exploreai.chat";
 
 export function CourseCta() {
   const { t } = usePrefs();
