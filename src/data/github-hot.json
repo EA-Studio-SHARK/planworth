@@ -1,11 +1,11 @@
 {
-  "snapshotDate": "2026-12-10",
+  "snapshotDate": "2026-12-11",
   "source": "GitHub REST Search API",
   "items": [
     {
       "owner": "thedotmack",
       "repo": "claude-mem",
-      "stars": 122441
+      "stars": 122554
     },
     {
       "owner": "deepseek-ai",
@@ -15,32 +15,32 @@
     {
       "owner": "Leonxlnx",
       "repo": "taste-skill",
-      "stars": 127787
+      "stars": 128159
     },
     {
       "owner": "affaan-m",
       "repo": "ECC",
-      "stars": 320524
+      "stars": 321092
     },
     {
       "owner": "stablyai",
       "repo": "orca",
-      "stars": 171229
+      "stars": 174689
     },
     {
       "owner": "DietrichGebert",
       "repo": "ponytail",
-      "stars": 208170
+      "stars": 208823
     },
     {
       "owner": "paperclipai",
       "repo": "paperclip",
-      "stars": 120824
+      "stars": 121052
     },
     {
       "owner": "Graphify-Labs",
       "repo": "graphify",
-      "stars": 159291
+      "stars": 159706
     },
     {
       "owner": "cheaper-inference",
@@ -50,12 +50,12 @@
     {
       "owner": "NousResearch",
       "repo": "hermes-agent",
-      "stars": 269823
+      "stars": 270546
     },
     {
       "owner": "firecrawl",
       "repo": "firecrawl",
-      "stars": 218813
+      "stars": 219251
     },
     {
       "owner": "tt-a1i",
@@ -80,7 +80,7 @@
     {
       "owner": "f",
       "repo": "prompts.chat",
-      "stars": 179751
+      "stars": 179830
     },
     {
       "owner": "ruvnet",
@@ -90,7 +90,7 @@
     {
       "owner": "browser-use",
       "repo": "browser-use",
-      "stars": 123167
+      "stars": 123233
     },
     {
       "owner": "OpenHands",
@@ -115,7 +115,7 @@
     {
       "owner": "langchain-ai",
       "repo": "langchain",
-      "stars": 150607
+      "stars": 150645
     },
     {
       "owner": "infiniflow",
@@ -130,7 +130,7 @@
     {
       "owner": "langflow-ai",
       "repo": "langflow",
-      "stars": 157195
+      "stars": 157231
     },
     {
       "owner": "hacksider",
@@ -140,7 +140,7 @@
     {
       "owner": "Significant-Gravitas",
       "repo": "AutoGPT",
-      "stars": 188412
+      "stars": 188440
     },
     {
       "owner": "google-gemini",
@@ -490,122 +490,122 @@
     {
       "owner": "mattpocock",
       "repo": "skills",
-      "stars": 344002
+      "stars": 344746
     },
     {
       "owner": "obra",
       "repo": "superpowers",
-      "stars": 335738
+      "stars": 336214
     },
     {
       "owner": "anomalyco",
       "repo": "opencode",
-      "stars": 232183
+      "stars": 232421
     },
     {
       "owner": "ultraworkers",
       "repo": "claw-code",
-      "stars": 194627
+      "stars": 194630
     },
     {
       "owner": "anthropics",
       "repo": "skills",
-      "stars": 206552
+      "stars": 206946
     },
     {
       "owner": "ollama",
       "repo": "ollama",
-      "stars": 189812
+      "stars": 189921
     },
     {
       "owner": "huggingface",
       "repo": "transformers",
-      "stars": 169753
+      "stars": 169786
     },
     {
       "owner": "msitarzewski",
       "repo": "agency-agents",
-      "stars": 173968
+      "stars": 174162
     },
     {
       "owner": "langgenius",
       "repo": "dify",
-      "stars": 162772
+      "stars": 162840
     },
     {
       "owner": "Snailclimb",
       "repo": "JavaGuide",
-      "stars": 159846
+      "stars": 159850
     },
     {
       "owner": "open-webui",
       "repo": "open-webui",
-      "stars": 160706
+      "stars": 160797
     },
     {
       "owner": "anthropics",
       "repo": "claude-code",
-      "stars": 158756
+      "stars": 158960
     },
     {
       "owner": "farion1231",
       "repo": "cc-switch",
-      "stars": 160297
+      "stars": 160498
     },
     {
       "owner": "Shubhamsaboo",
       "repo": "awesome-llm-apps",
-      "stars": 147511
+      "stars": 147618
     },
     {
       "owner": "garrytan",
       "repo": "gstack",
-      "stars": 143234
+      "stars": 143513
     },
     {
       "owner": "harry0703",
       "repo": "MoneyPrinterTurbo",
-      "stars": 148653
+      "stars": 148776
     },
     {
       "owner": "ggml-org",
       "repo": "llama.cpp",
-      "stars": 138530
+      "stars": 138746
     },
     {
       "owner": "openai",
       "repo": "codex",
-      "stars": 137839
+      "stars": 137949
     },
     {
       "owner": "VoltAgent",
       "repo": "awesome-design-md",
-      "stars": 138423
+      "stars": 138957
     },
     {
       "owner": "TauricResearch",
       "repo": "TradingAgents",
-      "stars": 125975
+      "stars": 126069
     },
     {
       "owner": "earendil-works",
       "repo": "pi",
-      "stars": 126543
+      "stars": 126717
     },
     {
       "owner": "JuliusBrussee",
       "repo": "caveman",
-      "stars": 125940
+      "stars": 126124
     },
     {
       "owner": "addyosmani",
       "repo": "agent-skills",
-      "stars": 123881
+      "stars": 124118
     },
     {
       "owner": "Panniantong",
       "repo": "Agent-Reach",
-      "stars": 119187
+      "stars": 119510
     },
     {
       "owner": "looplj",
@@ -845,7 +845,7 @@
     {
       "owner": "pbakaus",
       "repo": "impeccable",
-      "stars": 124773
+      "stars": 125225
     },
     {
       "owner": "mdiri-ai",
@@ -1100,7 +1100,7 @@
     {
       "owner": "nexu-io",
       "repo": "open-design",
-      "stars": 111774
+      "stars": 111911
     },
     {
       "owner": "simplexai-labs",
@@ -1210,7 +1210,7 @@
     {
       "owner": "sybil-solutions",
       "repo": "skill-distill",
-      "stars": 1418
+      "stars": 1434
     },
     {
       "owner": "drost-ai",
@@ -1225,7 +1225,7 @@
     {
       "owner": "EL4CTEO",
       "repo": "fast-anything",
-      "stars": 7189
+      "stars": 7248
     },
     {
       "owner": "pierridotite",
@@ -1270,12 +1270,12 @@
     {
       "owner": "erkamyaman",
       "repo": "safe-anything",
-      "stars": 1097
+      "stars": 1122
     },
     {
       "owner": "w01fb0ss",
       "repo": "PiBot",
-      "stars": 942
+      "stars": 955
     },
     {
       "owner": "kociden",
@@ -1315,7 +1315,7 @@
     {
       "owner": "xikhar",
       "repo": "papercraft",
-      "stars": 4175
+      "stars": 4388
     },
     {
       "owner": "Developing-Gamer",
@@ -1340,22 +1340,22 @@
     {
       "owner": "chanke17",
       "repo": "KuroCat",
-      "stars": 1123
+      "stars": 1134
     },
     {
       "owner": "alesha-pro",
       "repo": "llm.asm",
-      "stars": 6931
+      "stars": 7029
     },
     {
       "owner": "qianyiai",
       "repo": "KuroCat",
-      "stars": 3232
+      "stars": 3283
     },
     {
       "owner": "nexu-io",
       "repo": "opengame",
-      "stars": 6548
+      "stars": 6679
     },
     {
       "owner": "lizhenjie137",
@@ -1385,7 +1385,7 @@
     {
       "owner": "vuyp",
       "repo": "gta6-pc-race",
-      "stars": 389
+      "stars": 388
     },
     {
       "owner": "JuneYaooo",
@@ -1395,22 +1395,22 @@
     {
       "owner": "DeadInternetStudios",
       "repo": "100x-engineer-skill",
-      "stars": 5951
+      "stars": 6125
     },
     {
       "owner": "gary23w",
       "repo": "f-ck_data_brokers",
-      "stars": 5158
+      "stars": 5401
     },
     {
       "owner": "Moh4696",
       "repo": "inkworks-skill",
-      "stars": 961
+      "stars": 980
     },
     {
       "owner": "erkamyaman",
       "repo": "rea-games",
-      "stars": 772
+      "stars": 789
     },
     {
       "owner": "oriliz",
@@ -1420,17 +1420,17 @@
     {
       "owner": "sol1560",
       "repo": "Captae",
-      "stars": 2338
+      "stars": 2379
     },
     {
       "owner": "clipy-recorder",
       "repo": "clipy",
-      "stars": 2285
+      "stars": 2465
     },
     {
       "owner": "sresarehumantoo",
       "repo": "ARTEX-CC",
-      "stars": 525
+      "stars": 531
     },
     {
       "owner": "AnIT012",
@@ -1460,7 +1460,7 @@
     {
       "owner": "blotato",
       "repo": "contentskills",
-      "stars": 629
+      "stars": 657
     },
     {
       "owner": "Haruhi764",
@@ -1470,12 +1470,12 @@
     {
       "owner": "matheusmongarde",
       "repo": "garimpo",
-      "stars": 484
+      "stars": 493
     },
     {
       "owner": "scrolltide",
       "repo": "ai-studio-skill",
-      "stars": 1072
+      "stars": 1217
     },
     {
       "owner": "qianyushen",
@@ -1485,12 +1485,12 @@
     {
       "owner": "agentnativeinc",
       "repo": "v2",
-      "stars": 745
+      "stars": 752
     },
     {
       "owner": "Root0ne",
       "repo": "gguf-radar",
-      "stars": 775
+      "stars": 782
     },
     {
       "owner": "ysunyang4",
@@ -1525,7 +1525,7 @@
     {
       "owner": "sherwinvishesh",
       "repo": "clara",
-      "stars": 1004
+      "stars": 1006
     },
     {
       "owner": "infinitary-labs",
@@ -1540,7 +1540,7 @@
     {
       "owner": "mocasus",
       "repo": "unprompted",
-      "stars": 722
+      "stars": 726
     },
     {
       "owner": "google-deepmind",
@@ -1560,12 +1560,12 @@
     {
       "owner": "itsthecsguy",
       "repo": "ratchet",
-      "stars": 500
+      "stars": 516
     },
     {
       "owner": "Nyxera0x",
       "repo": "blueprint",
-      "stars": 466
+      "stars": 478
     },
     {
       "owner": "wrong-nebula",
@@ -1580,22 +1580,22 @@
     {
       "owner": "finiteloop",
       "repo": "truss",
-      "stars": 893
+      "stars": 901
     },
     {
       "owner": "NebuSec",
       "repo": "ArtexPot",
-      "stars": 1345
+      "stars": 1390
     },
     {
       "owner": "lumtekvn",
       "repo": "lumreels",
-      "stars": 664
+      "stars": 724
     },
     {
       "owner": "JamesDimachkie",
       "repo": "make-the-film",
-      "stars": 754
+      "stars": 781
     },
     {
       "owner": "openartifactsai",
@@ -1605,17 +1605,17 @@
     {
       "owner": "sarvarbekabdupattoyev",
       "repo": "dictator-win",
-      "stars": 821
+      "stars": 826
     },
     {
       "owner": "Belluxx",
       "repo": "sharp-search",
-      "stars": 1019
+      "stars": 1035
     },
     {
       "owner": "brainintelli",
       "repo": "BioSignal-Guided-LLM-Reinforcement-Learning",
-      "stars": 835
+      "stars": 841
     },
     {
       "owner": "xuliang2024",
@@ -1635,32 +1635,32 @@
     {
       "owner": "openai",
       "repo": "mcpfs",
-      "stars": 3621
+      "stars": 3745
     },
     {
       "owner": "matheusmongarde",
       "repo": "zapflow",
-      "stars": 506
+      "stars": 515
     },
     {
       "owner": "ibelick",
       "repo": "skills",
-      "stars": 2937
+      "stars": 3010
     },
     {
       "owner": "xikhar",
       "repo": "pixelcore",
-      "stars": 2332
+      "stars": 2491
     },
     {
       "owner": "HKUDS",
       "repo": "Game-Anything",
-      "stars": 5503
+      "stars": 6058
     },
     {
       "owner": "DimitriFourny",
       "repo": "vibeOS",
-      "stars": 983
+      "stars": 994
     },
     {
       "owner": "Taku-OS",
@@ -1680,12 +1680,12 @@
     {
       "owner": "sidharthrajaram",
       "repo": "walle",
-      "stars": 587
+      "stars": 592
     },
     {
       "owner": "StarKnightt",
       "repo": "golden-line",
-      "stars": 340
+      "stars": 344
     },
     {
       "owner": "1276486",
@@ -1695,32 +1695,32 @@
     {
       "owner": "wrong-nebula",
       "repo": "sculta",
-      "stars": 16552
+      "stars": 17974
     },
     {
       "owner": "datawhalechina",
       "repo": "how-agentic",
-      "stars": 1441
+      "stars": 1538
     },
     {
       "owner": "EL4CTEO",
       "repo": "rust-blender-mcp",
-      "stars": 1178
+      "stars": 1244
     },
     {
       "owner": "sakuraoxo-clio",
       "repo": "weiyu-vibevideo-skills",
-      "stars": 461
+      "stars": 495
     },
     {
       "owner": "eust-w",
       "repo": "open-robotics-plugin",
-      "stars": 317
+      "stars": 321
     },
     {
       "owner": "xintu1314",
       "repo": "screenbench",
-      "stars": 342
+      "stars": 351
     },
     {
       "owner": "rotejin",
@@ -1730,77 +1730,112 @@
     {
       "owner": "RitOnchain",
       "repo": "awesome-claude-trading",
-      "stars": 4052
+      "stars": 4284
     },
     {
       "owner": "sai2fast",
       "repo": "zword",
-      "stars": 1977
+      "stars": 2390
     },
     {
       "owner": "QwinkleTee",
       "repo": "fastsh",
-      "stars": 1770
+      "stars": 1942
     },
     {
       "owner": "liebridunin1973",
       "repo": "meshmuse",
-      "stars": 1422
+      "stars": 1430
     },
     {
       "owner": "aporiafox",
       "repo": "AI-Xue",
-      "stars": 792
+      "stars": 822
     },
     {
       "owner": "NVlabs",
       "repo": "nanolize",
-      "stars": 758
+      "stars": 933
     },
     {
       "owner": "boracomet",
       "repo": "go-anything",
-      "stars": 378
+      "stars": 407
     },
     {
       "owner": "erkamyaman",
       "repo": "sleepytoken",
-      "stars": 617
+      "stars": 778
     },
     {
       "owner": "mrnote-ai",
       "repo": "MRNote",
-      "stars": 1208
+      "stars": 1239
     },
     {
       "owner": "Misakago",
       "repo": "langcore-live2d-studio",
-      "stars": 1013
+      "stars": 2326
     },
     {
       "owner": "agnogad",
       "repo": "ohmyrust",
-      "stars": 381
+      "stars": 470
     },
     {
       "owner": "Butter-Creatives",
       "repo": "wrap-anything",
-      "stars": 354
+      "stars": 390
     },
     {
       "owner": "zahT3",
       "repo": "china",
-      "stars": 331
+      "stars": 362
     },
     {
       "owner": "ethanplusai",
       "repo": "designtaste",
-      "stars": 315
+      "stars": 332
     },
     {
       "owner": "jasonc00person",
       "repo": "fewchat",
       "stars": 303
+    },
+    {
+      "owner": "51bodila",
+      "repo": "all-uncensored-ai",
+      "stars": 3130
+    },
+    {
+      "owner": "Covex-Code",
+      "repo": "covex-neuron",
+      "stars": 3113
+    },
+    {
+      "owner": "andrewngcanton-gif",
+      "repo": "MCP-SuperAssistant-G",
+      "stars": 768
+    },
+    {
+      "owner": "mingzi206-gh",
+      "repo": "GemBridge",
+      "stars": 369
+    },
+    {
+      "owner": "sarwarner",
+      "repo": "dark-social-attribution",
+      "stars": 353
+    },
+    {
+      "owner": "Jaksenc",
+      "repo": "icon-design",
+      "stars": 332
+    },
+    {
+      "owner": "papapitufo",
+      "repo": "atlas",
+      "stars": 314
     }
   ]
 }
