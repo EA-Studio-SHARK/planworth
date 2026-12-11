@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-11",
+  "days": 1,
+  "headline": "一份按品牌设计系统整理的DESIGN.md合集正在GitHub升温，复制进项目后即可让编程代理按同一套视觉语言生成界面。",
+  "headlineEn": "A GitHub collection of brand DESIGN.md files is climbing, so you can drop one into a repo and have coding agents generate UI in that visual language.",
+  "lead": {
+    "source": "github",
+    "name": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "zh": "把热门品牌的设计系统收成DESIGN.md，丢进项目即可让编程代理生成风格一致的界面。",
+    "en": "Plain-text design systems from known brands, meant to sit in a repo so agents keep generated UI on-brand.",
+    "stars": 138957,
+    "gain": 534,
+    "why": "把设计系统收成代理能直接读的Markdown，丢进仓库根目录即可约束界面生成，省掉Figma导出和额外schema。",
+    "whyEn": "Markdown design systems in the repo let agents follow tokens and layout rules without Figma exports or extra schemas."
+  },
+  "sections": [
+    {
+      "title": "终端编码代理与额度条",
+      "titleEn": "Terminal coding agents and quota on the Touch Bar",
+      "items": [
+        {
+          "source": "github",
+          "name": "anomalyco/opencode",
+          "url": "https://github.com/anomalyco/opencode",
+          "zh": "开源编码代理，可在终端里用自然语言改代码。",
+          "en": "An open-source agent for writing and editing code from the terminal.",
+          "stars": 232421,
+          "gain": 238
+        },
+        {
+          "source": "producthunt",
+          "name": "Lumo Code",
+          "url": "https://www.producthunt.com/products/proton-2",
+          "zh": "在终端进行私密的AI编程。",
+          "en": "AI coding in the terminal, with an emphasis on privacy."
+        },
+        {
+          "source": "producthunt",
+          "name": "TouchBar Layers",
+          "url": "https://www.producthunt.com/products/touchbar-layers",
+          "zh": "在Mac的Touch Bar上实时查看Claude与Codex额度。",
+          "en": "See remaining Claude and Codex quota on the Mac Touch Bar."
+        }
+      ]
+    },
+    {
+      "title": "仓库瘦身、录屏与代理搜索",
+      "titleEn": "Smaller repos, screen recordings, and agent search",
+      "items": [
+        {
+          "source": "github",
+          "name": "NVlabs/nanolize",
+          "url": "https://github.com/NVlabs/nanolize",
+          "zh": "英伟达实验室开源的仓库重写流程，README称代码量约减半并保留选定行为。",
+          "en": "NVIDIA Labs project that has an agent rewrite a repo smaller while keeping chosen behavior.",
+          "stars": 933,
+          "gain": 175
+        },
+        {
+          "source": "github",
+          "name": "clipy-recorder/clipy",
+          "url": "https://github.com/clipy-recorder/clipy",
+          "zh": "开源录屏，录完后把转录、关键时刻和截图交给Claude Code、Codex或Cursor。",
+          "en": "An open-source recorder that feeds transcripts, highlights, and stills to Claude Code, Codex, and Cursor.",
+          "stars": 2465,
+          "gain": 180
+        },
+        {
+          "source": "producthunt",
+          "name": "Exa 3.1",
+          "url": "https://www.producthunt.com/products/exa-ai",
+          "zh": "面向AI代理的搜索服务，并扩大了结构化索引。",
+          "en": "Agent-oriented search backed by a larger structured index."
+        }
+      ]
+    },
+    {
+      "title": "技能包、MCP文件系统与对话数据",
+      "titleEn": "Agent skills, MCP as files, and data in chat",
+      "items": [
+        {
+          "source": "github",
+          "name": "addyosmani/agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "zh": "把资深工程里的流程、质量门禁与实践打成可供编码代理复用的技能包。",
+          "en": "Skills that encode senior-engineer process so coding agents follow the same gates from plan to ship.",
+          "stars": 124118,
+          "gain": 237
+        },
+        {
+          "source": "github",
+          "name": "openai/mcpfs",
+          "url": "https://github.com/openai/mcpfs",
+          "zh": "将MCP挂成只读文件系统，用Unix工具读资源、用命令跑工具，官方称仅是开发演示。",
+          "en": "Mount MCP servers as a read-only filesystem and invoke tools from the shell; the authors call it a developer demo.",
+          "stars": 3745,
+          "gain": 124
+        },
+        {
+          "source": "producthunt",
+          "name": "Superintendent",
+          "url": "https://www.producthunt.com/products/superintendent-app",
+          "zh": "给人与AI一起用的SQL桌面应用，支持CSV与数据库。",
+          "en": "Desktop SQL for people and models, aimed at CSV files and databases."
+        },
+        {
+          "source": "producthunt",
+          "name": "Brandfetch for ChatGPT",
+          "url": "https://www.producthunt.com/products/brandfetch",
+          "zh": "可在ChatGPT中取用品牌真实logo、配色与字体，介绍称覆盖超五千万个品牌。",
+          "en": "Brand logos, palettes, and typefaces available inside ChatGPT at large catalog scale."
+        }
+      ]
+    }
+  ]
+}
