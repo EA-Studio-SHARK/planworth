@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-12",
+  "days": 1,
+  "headline": "Ponytail 把编程代理往少写代码上推，README 称 Claude Code 对照里代码量降百分之五十三，风险逻辑带测试反而更多。",
+  "headlineEn": "Ponytail pushes coding agents to write less. The README reports 53 percent less code in a Claude Code bake-off, with tests on more of the risky logic.",
+  "lead": {
+    "source": "github",
+    "name": "DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "zh": "把编程代理调成能不写就不写的资深习惯，并在 Claude Code 上做了对照测试。",
+    "en": "A skill that trains coding agents to cut work instead of adding it, measured against the same agent in Claude Code.",
+    "stars": 209930,
+    "gain": 1107,
+    "why": "README 称同一代理在 39 项任务中代码量、耗时、费用和 token 均下降，风险逻辑带测试的比例从百分之六十八升到百分之九十八。",
+    "whyEn": "The README says the same Claude Code agent used less code, time, money, and tokens across 39 tasks, while tests on risky logic rose from 68 percent to 98 percent."
+  },
+  "sections": [
+    {
+      "title": "界面审计、钉住截图和仓库盒模型",
+      "titleEn": "UI audits, pinned screenshots, and a boxed repo map",
+      "items": [
+        {
+          "source": "github",
+          "name": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "zh": "给编程代理一套设计用语，发版前用点评和审计拦住敷衍界面。",
+          "en": "A skill pack that steers coding agents toward polish, then reviews the UI before you ship.",
+          "stars": 125617,
+          "gain": 392
+        },
+        {
+          "source": "producthunt",
+          "name": "SnapDraw 2.0",
+          "url": "https://www.producthunt.com/products/snapdraw",
+          "zh": "把截图钉在窗口最上层，并将其路径贴进你的代理。",
+          "en": "Keeps a screenshot floating on top and drops its file path into your agent."
+        },
+        {
+          "source": "github",
+          "name": "papapitufo/atlas",
+          "url": "https://github.com/papapitufo/atlas",
+          "zh": "Claude Code 插件，把仓库收成可层层点开的盒子，并标出改了什么。",
+          "en": "A Claude Code plugin that folds a repo into nested boxes and shows what just changed.",
+          "stars": 633,
+          "gain": 319
+        },
+        {
+          "source": "github",
+          "name": "Jaksenc/icon-design",
+          "url": "https://github.com/Jaksenc/icon-design",
+          "zh": "同一套图标技能可给 Claude Code、Codex 和 Cursor 用，可对齐现有图标或重画一套。",
+          "en": "One icon skill for Claude Code, Codex, and Cursor that matches an existing set or draws a new one.",
+          "stars": 517,
+          "gain": 185
+        }
+      ]
+    },
+    {
+      "title": "代理套件与给代理用的待办",
+      "titleEn": "Agent harnesses and a to-do list for agents",
+      "items": [
+        {
+          "source": "github",
+          "name": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "zh": "面向 Claude Code、Codex、OpenCode 与 Cursor 的代理套件，捆绑技能、记忆和安全检查。",
+          "en": "An agent harness for Claude Code, Codex, OpenCode, and Cursor that bundles skills, memory, and security checks.",
+          "stars": 321555,
+          "gain": 463
+        },
+        {
+          "source": "producthunt",
+          "name": "Roma",
+          "url": "https://www.producthunt.com/products/roma-2",
+          "zh": "一份给 AI 代理准备的待办清单。",
+          "en": "Task tracking written for the agents you run."
+        },
+        {
+          "source": "github",
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "zh": "可扩展的代理套件，含统一模型接口、循环、终端界面和编程 CLI。",
+          "en": "A small agent harness with a shared model API, a loop, a terminal UI, and a coding CLI you can extend.",
+          "stars": 126865,
+          "gain": 148
+        }
+      ]
+    }
+  ]
+}
