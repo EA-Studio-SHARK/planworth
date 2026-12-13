@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-13",
+  "days": 1,
+  "headline": "Orca用你已有的Claude Code或Codex订阅，在Slack与手机上调度机器人，技能包、会话记忆和按提示选模型同一天上涨。",
+  "headlineEn": "Orca runs bot fleets on the Claude Code or Codex plan you already pay for, while skill packs, session memory, and prompt-based routing also climbed.",
+  "lead": {
+    "source": "github",
+    "name": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "zh": "用自带的Claude Code或Codex订阅拉起机器人队，覆盖桌面、手机和远程运行时。",
+    "en": "Bring your own Claude Code or Codex subscription and run bots from a desktop app, a phone, or a machine you are not sitting at.",
+    "stars": 178508,
+    "gain": 1682,
+    "why": "它把提问入口放到Slack、Linear和GitHub，任务仍跑在你自己的代理上，需要接手时打开一个标签页即可。",
+    "whyEn": "Requests can start in Slack, Linear, or GitHub while the work stays on your agent, and you pick up the thread in a review view when it blocks."
+  },
+  "sections": [
+    {
+      "title": "把可组合技能塞进编程代理",
+      "titleEn": "Composable skills loaded into coding agents",
+      "items": [
+        {
+          "source": "github",
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "zh": "作者从日常.agents目录抽出一批小而可改的技能，面向真实工程而非随手生成。",
+          "en": "Small skills taken from a working .agents folder, meant to stay editable instead of handing the whole process to a framework.",
+          "stars": 345940,
+          "gain": 608
+        },
+        {
+          "source": "github",
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "zh": "一套可组合技能加初始指令，让编程代理按同一套开发方法推进。",
+          "en": "Skills plus bootstrap instructions that keep a coding agent on one development loop.",
+          "stars": 337023,
+          "gain": 376
+        },
+        {
+          "source": "github",
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "zh": "官方公开的Agent Skills实现，用文件夹中的说明和脚本教Claude重复做专项任务。",
+          "en": "Public skill folders from Anthropic that Claude loads when a specialized, repeatable task shows up.",
+          "stars": 207571,
+          "gain": 321
+        }
+      ]
+    },
+    {
+      "title": "工作看板、供应商切换和局域网遥控",
+      "titleEn": "Work boards, provider switching, and LAN remote control",
+      "items": [
+        {
+          "source": "github",
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "zh": "开源界面给一队工作代理分目标、看任务和费用，代理仍由你自带。",
+          "en": "An open-source board for assigning goals and tracking spend across a team of agents you bring yourself.",
+          "stars": 121407,
+          "gain": 173
+        },
+        {
+          "source": "github",
+          "name": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "zh": "跨平台桌面端可切换Claude Code与Codex等接口，并集中管理MCP、技能和提示词。",
+          "en": "A desktop manager that switches Claude Code and Codex providers and edits MCP, skills, and prompts without hand-editing config files.",
+          "stars": 160842,
+          "gain": 177
+        },
+        {
+          "source": "producthunt",
+          "name": "BrewPing",
+          "url": "https://www.producthunt.com/products/brewping",
+          "zh": "在局域网内用手机控制编程代理。",
+          "en": "A phone client that reaches coding agents over your local network."
+        }
+      ]
+    },
+    {
+      "title": "本机按难度选模型并跨会话留记忆",
+      "titleEn": "Local routing by difficulty and memory across sessions",
+      "items": [
+        {
+          "source": "github",
+          "name": "sherwinvishesh/Intelligent-Model-Router",
+          "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+          "zh": "本机给每条提示打分再改送到更便宜的模型。作者称最高可少花百分之七十六。",
+          "en": "On your machine each prompt is scored and sent to the cheapest model that can handle it. The author claims savings of up to seventy-six percent.",
+          "stars": 584,
+          "gain": 202
+        },
+        {
+          "source": "github",
+          "name": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "zh": "把代理会话压缩存档，下次在Claude Code、Codex等工具里注入相关上下文。",
+          "en": "Session traces are compressed and stored, then relevant pieces are injected the next time Claude Code, Codex, and similar tools start.",
+          "stars": 122741,
+          "gain": 91
+        }
+      ]
+    },
+    {
+      "title": "离线会议录音和每次构建测移动应用",
+      "titleEn": "Offline meeting capture and mobile tests on every build",
+      "items": [
+        {
+          "source": "producthunt",
+          "name": "LocalBrief",
+          "url": "https://www.producthunt.com/products/localbrief",
+          "zh": "面向iPhone与Mac的完全离线人工智能会议录音和工作室。",
+          "en": "An AI meeting recorder and studio that remains on iPhone and Mac with no cloud involvement."
+        },
+        {
+          "source": "producthunt",
+          "name": "Aucert",
+          "url": "https://www.producthunt.com/products/aucert",
+          "zh": "每次构建都用人工智能专家测试你的移动应用。",
+          "en": "AI specialists exercise your mobile app whenever a new build appears."
+        }
+      ]
+    }
+  ]
+}
