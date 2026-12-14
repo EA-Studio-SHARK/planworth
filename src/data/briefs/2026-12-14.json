@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-14",
+  "days": 1,
+  "headline": "给智能体用的纯Rust三维建模引擎Sculta一天涨了三千多星，代码图谱、审阅护栏和夜间代工也挤进编程代理的日常。",
+  "headlineEn": "A tiny Rust 3D engine for agents jumped thousands of stars in a day, while codebase graphs, review guards, and overnight token spenders moved into coding-agent workflows.",
+  "lead": {
+    "source": "github",
+    "name": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "zh": "面向智能体的纯Rust无头三维建模引擎，带命令行与MCP服务，用来替代无头Blender的网格与布尔流程。",
+    "en": "A small pure-Rust headless 3D modeler for agents, with a CLI and MCP server, aimed at replacing headless Blender for mesh and boolean work.",
+    "stars": 24890,
+    "gain": 3440,
+    "why": "编程代理要改网格、做布尔运算时，往往只能硬调体积巨大的无头Blender。Sculta把建模、命令行和MCP收进一个很小的Rust二进制，让智能体用声明式管道直接操作三维，而不是去维护一套桌面软件栈。",
+    "whyEn": "Coding agents that need mesh edits and booleans usually end up driving a huge headless Blender stack. Sculta packs modeling, a CLI, and an MCP server into a small Rust binary so agents can operate 3D through a declarative pipe instead of a desktop toolchain."
+  },
+  "sections": [
+    {
+      "title": "代码图谱与页面品味",
+      "titleEn": "Code graphs and taste for generated pages",
+      "items": [
+        {
+          "source": "github",
+          "name": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "zh": "把代码、文档、SQL和配置收成可查询图谱，供Claude Code与Cursor等当本地技能用。",
+          "en": "Turns a repo plus its docs, SQL, and configs into a queryable graph that Claude Code, Cursor, Codex, and Gemini CLI can load as a local skill.",
+          "stars": 160747,
+          "gain": 364
+        },
+        {
+          "source": "github",
+          "name": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "zh": "给编程代理加上美术方向、参考图和浏览器核对，减少千篇一律的生成页面。",
+          "en": "Hands coding agents art direction, reference stills, and a browser check so pages look less like default model output.",
+          "stars": 129104,
+          "gain": 292
+        }
+      ]
+    },
+    {
+      "title": "审阅、压缩输出和夜间花额度",
+      "titleEn": "Review, shorter traces, and overnight leftover tokens",
+      "items": [
+        {
+          "source": "github",
+          "name": "JuliusBrussee/caveman",
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "zh": "用技能和本地代理压缩回答与工具输出，README称同一模型下每道完成题可比Codex少花约两成。",
+          "en": "A skill plus local proxy that shortens replies and tool output, with originals still recoverable. The README says cost per solved task was about one fifth below Codex on the same model.",
+          "stars": 126655,
+          "gain": 189
+        },
+        {
+          "source": "producthunt",
+          "name": "CodeRabbit v2 Review Harness",
+          "url": "https://www.producthunt.com/products/coderabbit",
+          "zh": "按次付费做人工智能代码检查，并沿代码库做更深追踪。",
+          "en": "AI code review billed per review, with deeper tracing through the codebase."
+        },
+        {
+          "source": "github",
+          "name": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "zh": "给Claude Code等代理加审阅、浏览器质检和破坏性命令拦截，并让拉取请求自带证据。",
+          "en": "Adds review, browser QA, and a destructive-command guard for Claude Code and peers, then opens pull requests that carry their own evidence.",
+          "stars": 143946,
+          "gain": 127
+        },
+        {
+          "source": "producthunt",
+          "name": "Searchlight",
+          "url": "https://www.producthunt.com/products/searchlight-3",
+          "zh": "在Mac上搜索应用、文件，以及Codex与Claude的对话线程。",
+          "en": "Search Mac apps and files together with your Codex and Claude conversation threads."
+        },
+        {
+          "source": "github",
+          "name": "erkamyaman/sleepytoken",
+          "url": "https://github.com/erkamyaman/sleepytoken",
+          "zh": "趁你睡觉把剩余额度花掉，从笔记和会话里挑未做完的想法，交给编程代理连夜开工。",
+          "en": "Spends leftover usage while you sleep by mining notes and agent sessions, then handing unfinished ideas to coding agents overnight.",
+          "stars": 1322,
+          "gain": 206
+        }
+      ]
+    },
+    {
+      "title": "常驻代理与本地仓库桥接",
+      "titleEn": "Persistent agents and a bridge to local repos",
+      "items": [
+        {
+          "source": "github",
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "zh": "Nous Research的可自改进代理，能从经验里沉淀技能，并在会话之间记住你是谁。",
+          "en": "A Nous Research agent with a learning loop that turns experience into skills and keeps a model of you across sessions.",
+          "stars": 271944,
+          "gain": 631
+        },
+        {
+          "source": "producthunt",
+          "name": "Filament",
+          "url": "https://www.producthunt.com/products/filament-3",
+          "zh": "给朋友和他们的智能体用的免费群聊。",
+          "en": "Free group chat built for people and the agents they bring along."
+        },
+        {
+          "source": "github",
+          "name": "msitarzewski/agency-agents",
+          "url": "https://github.com/msitarzewski/agency-agents",
+          "zh": "一组带人设的专职智能体，可用桌面应用装进Claude Code、Cursor、Codex和Gemini。",
+          "en": "A roster of specialist agents with a desktop app that installs them into Claude Code, Cursor, Codex, Gemini, and similar tools.",
+          "stars": 175311,
+          "gain": 713
+        },
+        {
+          "source": "github",
+          "name": "mingzi206-gh/GemBridge",
+          "url": "https://github.com/mingzi206-gh/GemBridge",
+          "zh": "把Gemini、Claude网页端经HTTPS接到本地仓库，带远程MCP、OAuth和改前检查点。",
+          "en": "Bridges Gemini and Claude web clients to local repos over HTTPS, with remote MCP, OAuth, and automatic checkpoints.",
+          "stars": 620,
+          "gain": 115
+        }
+      ]
+    }
+  ]
+}
