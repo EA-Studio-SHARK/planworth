@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-16",
+  "days": 2,
+  "headline": "用纯代码复刻讲解片风格的Claude Code技能两天涨超千星，DESIGN.md与工程技能包继续给代理对齐界面和交付流程。",
+  "headlineEn": "A Claude Code skill that rebuilds explainer-video looks in Three.js gained over a thousand stars in two days, as DESIGN.md kits and engineering skills keep steering how agents ship UI.",
+  "lead": {
+    "source": "github",
+    "name": "doorlessai/explainer-video",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "zh": "面向Claude Code与Codex的技能，用Three.js模板在本地渲讲解视频。",
+    "en": "A skill for Claude Code, Codex and Cursor that renders explainer videos locally from Three.js and Canvas templates.",
+    "stars": 1524,
+    "gain": 1023,
+    "why": "两天新增一千零二十三星。README写明提供一百三十余套Three.js与Canvas模板，复刻常见讲解频道的构图与动效，并在本地导出带配音字幕的1080p影片。",
+    "whyEn": "The repo added 1,023 stars in two days. Its README lists 132 deterministic Three.js and Canvas templates modeled on known explainer channels, rendering captioned 1080p on the local machine."
+  },
+  "sections": [
+    {
+      "title": "设计语言、像素画与动画代理",
+      "titleEn": "Design language, pixel art, and animation agents",
+      "items": [
+        {
+          "source": "github",
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "zh": "收集各品牌设计系统的DESIGN.md，放入项目后可让编程代理按同一套语言生成界面。",
+          "en": "A catalog of DESIGN.md files distilled from brand systems, so coding agents can generate UI that follows one written visual language.",
+          "stars": 140807,
+          "gain": 442
+        },
+        {
+          "source": "producthunt",
+          "name": "Agent Max by Animaker",
+          "url": "https://www.producthunt.com/products/animaker",
+          "zh": "按标语，整间动画工作室被收进一个人工智能代理。",
+          "en": "Animaker presents an agent that stands in for a full animation studio."
+        },
+        {
+          "source": "github",
+          "name": "xikhar/pixelcore",
+          "url": "https://github.com/xikhar/pixelcore",
+          "zh": "面向编程代理的像素画技能，用图层、材质和光照算子生成游戏画面与循环动画。",
+          "en": "An agent skill for composing pixel-art games and loops from depth planes, materials and light operators.",
+          "stars": 3028,
+          "gain": 136
+        }
+      ]
+    },
+    {
+      "title": "编码代理、工程门禁与仓库瘦身",
+      "titleEn": "Coding agents, engineering gates, and smaller repos",
+      "items": [
+        {
+          "source": "github",
+          "name": "anomalyco/opencode",
+          "url": "https://github.com/anomalyco/opencode",
+          "zh": "开源编码代理，可在本机用脚本或包管理器安装。",
+          "en": "An open-source coding agent you install on your own machine via a script or common package managers.",
+          "stars": 233275,
+          "gain": 322
+        },
+        {
+          "source": "producthunt",
+          "name": "RSCode",
+          "url": "https://www.producthunt.com/products/rscode",
+          "zh": "标语写的是用Rust在GPUI上把VS Code重做成原生应用。",
+          "en": "Pitched as a native rebuild of VS Code in Rust on top of GPUI."
+        },
+        {
+          "source": "github",
+          "name": "NVlabs/nanolize",
+          "url": "https://github.com/NVlabs/nanolize",
+          "zh": "英伟达实验室项目，让你正在用的编码代理把任意仓库改写成更小且行为保持的版本。",
+          "en": "An NVIDIA labs project that asks your existing coding agent to shrink a repository while keeping the behaviors you specify.",
+          "stars": 1337,
+          "gain": 176
+        },
+        {
+          "source": "producthunt",
+          "name": "Sakana Code",
+          "url": "https://www.producthunt.com/products/sakana-fugu",
+          "zh": "专为Sakana Fugu Max打造的编码代理。",
+          "en": "A coding agent made specifically to run with Sakana Fugu Max."
+        },
+        {
+          "source": "github",
+          "name": "addyosmani/agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "zh": "把从立项到测试、审查和上线的工程门禁，写成编码代理可反复执行的技能。",
+          "en": "Packaged workflows and quality gates that coding agents can follow from spec through review and release.",
+          "stars": 124885,
+          "gain": 224
+        }
+      ]
+    },
+    {
+      "title": "代理的邮箱、网页与手机小组件",
+      "titleEn": "Agent inboxes, web access, and phone widgets",
+      "items": [
+        {
+          "source": "producthunt",
+          "name": "postmote",
+          "url": "https://www.producthunt.com/products/postmote",
+          "zh": "按介绍，给人工智能代理单独配一个电子邮箱收件箱。",
+          "en": "Offers an email inbox that belongs to the agent rather than to you."
+        },
+        {
+          "source": "github",
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "zh": "把代理接到网页搜索与阅读，并可通过资料库查询财报、判例和论文等来源。",
+          "en": "Infrastructure that lets agents search and read the web, and query a library of filings, court records and papers.",
+          "stars": 220638,
+          "gain": 439
+        },
+        {
+          "source": "producthunt",
+          "name": "Claude Widgets",
+          "url": "https://www.producthunt.com/products/claude",
+          "zh": "可在手机上向Claude要一个定制的主屏幕小组件。",
+          "en": "Lets you ask Claude to build a custom widget for your phone Home Screen."
+        }
+      ]
+    }
+  ]
+}
