@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-17",
+  "days": 1,
+  "headline": "开源 macOS 语音屏幕代理对标 OpenAI Skydive，仓库一天多一万五千星；编程代理则在少写代码、设计审稿和技能同步上分头推进。",
+  "headlineEn": "Open-source macOS voice-and-screen agents take on OpenAI Skydive, while coding-agent skills push for less code, design review, and shared skill files.",
+  "lead": {
+    "source": "github",
+    "name": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "zh": "语音加屏幕的 macOS 代理，说话未完就开始点，模型不绑一家。",
+    "en": "A macOS agent that watches the screen, listens, and clicks while you are still talking, with the model left up to you.",
+    "stars": 19217,
+    "gain": 15542,
+    "why": "仓库一天增加 15542 星，定位成可接任意模型的 macOS 语音与屏幕代理，说话尚未结束就会开始点击。",
+    "whyEn": "It added 15542 stars in a day as a macOS voice-and-screen agent that can use any model and starts clicking before you finish speaking."
+  },
+  "sections": [
+    {
+      "title": "开源桌面代理在对标 Skydive",
+      "titleEn": "Open desktop agents lined up against Skydive",
+      "items": [
+        {
+          "source": "github",
+          "name": "saadkamal/opensky",
+          "url": "https://github.com/saadkamal/opensky",
+          "zh": "用语音或文字操控桌面，可接 ChatGPT 或 Gemini Live，也可离线跑 Ollama 与 Whisper。",
+          "en": "Voice or text desktop control on macOS, Windows, and Linux, with cloud live models or a local Ollama and Whisper path.",
+          "stars": 3116,
+          "gain": 2569
+        },
+        {
+          "source": "producthunt",
+          "name": "Opendive",
+          "url": "https://www.producthunt.com/products/opendive-2",
+          "zh": "开源的 Skydive 替代，覆盖 Windows 与 macOS。",
+          "en": "A Windows and macOS build that positions itself against Skydive and is released as open source."
+        }
+      ]
+    },
+    {
+      "title": "少写代码、设计审稿和技能同步",
+      "titleEn": "Less code, design review, and skill sync",
+      "items": [
+        {
+          "source": "github",
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "zh": "README 称接入后代码量降 53%、耗时降 41%，并让更多风险逻辑带着测试合并。",
+          "en": "A skill that pushes the agent to delete work instead of adding it, with the README citing lower code volume and time on Claude Code tasks.",
+          "stars": 214783,
+          "gain": 1098
+        },
+        {
+          "source": "github",
+          "name": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "zh": "给编程代理装设计词表，生成后用 critique 与 audit 检查，避免把敷衍界面发出去。",
+          "en": "A shared design vocabulary for coding agents, with critique and audit passes meant to catch sloppy UI before it ships.",
+          "stars": 127380,
+          "gain": 561
+        },
+        {
+          "source": "github",
+          "name": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "zh": "面向 Claude Code、Codex、Cursor 的代理运行时，覆盖技能、记忆与安全。",
+          "en": "A harness around Claude Code, Codex, Cursor and similar tools, bundling skills, memory and security rather than a new chat app.",
+          "stars": 323979,
+          "gain": 710
+        },
+        {
+          "source": "producthunt",
+          "name": "viewtower.ai",
+          "url": "https://www.producthunt.com/products/viewtower-ai",
+          "zh": "在团队和多个代理之间管理和同步 AI Agent Skills。",
+          "en": "Keeps agent skills in sync across a team and the agents they run."
+        },
+        {
+          "source": "producthunt",
+          "name": "Zots",
+          "url": "https://www.producthunt.com/products/zots",
+          "zh": "编程代理之间多一层互相调用的通道。",
+          "en": "A layer so coding agents can talk to other coding agents."
+        }
+      ]
+    },
+    {
+      "title": "回放改动、Windows 命令与无头 Blender",
+      "titleEn": "Replay edits, Windows commands, headless Blender",
+      "items": [
+        {
+          "source": "github",
+          "name": "JJordan0C/owlr-ai",
+          "url": "https://github.com/JJordan0C/owlr-ai",
+          "zh": "在 VS Code 里回放 Claude Code 与 Codex 的每次改动，按一次提示分组。",
+          "en": "Replays Claude Code and Codex edits live in VS Code, grouped by the prompt that caused them.",
+          "stars": 733,
+          "gain": 224
+        },
+        {
+          "source": "github",
+          "name": "QwinkleTee/fastsh",
+          "url": "https://github.com/QwinkleTee/fastsh",
+          "zh": "单文件 Windows 命令执行器，兼网页提炼与 MCP 服务，给代理少等进程。",
+          "en": "A standalone Windows exe that runs commands, distills web pages, and speaks MCP, aimed at coding agents stuck on shell startup.",
+          "stars": 2525,
+          "gain": 262
+        },
+        {
+          "source": "github",
+          "name": "anomalyco/baku",
+          "url": "https://github.com/anomalyco/baku",
+          "zh": "无头 Blender 常驻进程，代理用 JS 方言调 bpy，带 CLI 与 MCP。",
+          "en": "Headless Blender kept warm for agents, exposing the scene through a JavaScript dialect plus CLI and MCP instead of free-form Python.",
+          "stars": 928,
+          "gain": 217
+        }
+      ]
+    }
+  ]
+}
