@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-18",
+  "days": 1,
+  "headline": "Orca 把自有 Claude Code 订阅拉成可调度机器人队，工程 Skills 包和桌面点击代理同一天挤进开发者时间线。",
+  "headlineEn": "Orca turns a Claude Code plan you already pay for into a dispatchable bot fleet, while skills packs and desktop agents land on the same day.",
+  "lead": {
+    "source": "github",
+    "name": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "zh": "自带订阅在桌面、手机与远程环境调度机器人，并可从 Slack、GitHub 派活后接手。",
+    "en": "Bring your own Claude Code or Codex subscription, run a bot fleet on desktop, phone, or remote machines, and send work from Slack or GitHub.",
+    "stars": 192001,
+    "gain": 2782,
+    "why": "每天用 Claude Code 的人缺的不是又一个模型，而是把已付订阅变成可并行的机器人队。Orca 从 Slack 或 GitHub 派活，做完能回看测试过的拉取请求，再决定要不要亲手改。",
+    "whyEn": "Daily Claude Code users are short on parallel hands, not another model. Orca dispatches jobs from Slack or GitHub and returns a tested pull request you can step into."
+  },
+  "sections": [
+    {
+      "title": "给编程代理用的工程 Skills",
+      "titleEn": "Engineering skills packs for coding agents",
+      "items": [
+        {
+          "source": "github",
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "zh": "作者日常工程用的一组可组合技能，刻意做小、可改，并强调不把流程所有权交给框架。",
+          "en": "Small, swappable skills from real engineering practice, written so you keep the process instead of handing it to a heavyweight kit.",
+          "stars": 350887,
+          "gain": 1167
+        },
+        {
+          "source": "github",
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "zh": "一套可组合技能加初始指令，让编程代理按同一套软件开发方法干活。",
+          "en": "Composable skills plus a bootstrap that makes coding agents follow one software development method.",
+          "stars": 339807,
+          "gain": 573
+        },
+        {
+          "source": "github",
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "zh": "Anthropic 公开的 Agent Skills 实现，用文件夹装指令、脚本和资源，按任务动态加载。",
+          "en": "Public skill folders from Anthropic: instructions, scripts, and resources Claude loads when specialized work shows up.",
+          "stars": 209093,
+          "gain": 333
+        },
+        {
+          "source": "producthunt",
+          "name": "Vocci",
+          "url": "https://www.producthunt.com/products/vocci",
+          "zh": "从谈话里抽出任务，交给 Claude 或 Codex 去执行。",
+          "en": "Turns a spoken or written exchange into a unit of work for Claude or Codex."
+        }
+      ]
+    },
+    {
+      "title": "桌面点击与语音入口",
+      "titleEn": "Desktop clicks and voice front doors",
+      "items": [
+        {
+          "source": "github",
+          "name": "lymvista/DeskDive",
+          "url": "https://github.com/lymvista/DeskDive",
+          "zh": "README 称约十七兆的 Rust 桌面代理，可接任意模型和标准输入输出 MCP，定位为 Skydive 的开源替代。",
+          "en": "README describes a roughly 17 MB Rust binary that drives the desktop with any model and stdio MCP, as an open-source stand-in for Skydive.",
+          "stars": 2307,
+          "gain": 1046
+        },
+        {
+          "source": "github",
+          "name": "codeWithNitish01/OpenUltron",
+          "url": "https://github.com/codeWithNitish01/OpenUltron",
+          "zh": "零费用的 Windows 语音助手，声纹只应你、离线唤醒，并可切到语音操控键鼠的 Pilot 模式。",
+          "en": "A no-cost Windows voice assistant that answers only your voice, wakes offline, and can take the mouse in Pilot mode.",
+          "stars": 1233,
+          "gain": 298
+        },
+        {
+          "source": "producthunt",
+          "name": "Caramel-2",
+          "url": "https://www.producthunt.com/products/caramel-2-3",
+          "zh": "免费开源的语音模型，官方称听起来很像真人。",
+          "en": "A free, open-source voice model, listed as sounding close to a human."
+        }
+      ]
+    },
+    {
+      "title": "机群看板、供应商切换与跨会话记忆",
+      "titleEn": "Agent boards, provider switching, and cross-session memory",
+      "items": [
+        {
+          "source": "github",
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "zh": "开源的工作台，用来给一队自带代理分目标、盯进度和成本。",
+          "en": "Open-source ops for a team of agents you bring yourself: goals, progress, and cost on one board.",
+          "stars": 122713,
+          "gain": 260
+        },
+        {
+          "source": "github",
+          "name": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "zh": "桌面里一键切换 Claude Code、Codex、OpenCode 等的接口，并集中改 MCP、技能和提示词。",
+          "en": "Switch API providers for Claude Code, Codex, and OpenCode without hand-editing config, and edit MCP, skills, and prompts together.",
+          "stars": 162136,
+          "gain": 250
+        },
+        {
+          "source": "github",
+          "name": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "zh": "把代理会话里的动作压缩后存下来，下次会话再注入相关上下文，兼容 Claude Code 等多套代理。",
+          "en": "Captures an agent's session, compresses it, and injects what still matters the next time you open Claude Code or another harness.",
+          "stars": 123253,
+          "gain": 94
+        }
+      ]
+    }
+  ]
+}
