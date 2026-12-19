@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-19",
+  "days": 1,
+  "headline": "面向 AI 代理的纯 Rust 三维引擎 Sculta 星标大涨，提供 B-rep 建模、命令行与 MCP，意在替代无头 Blender。",
+  "headlineEn": "Sculta, a compact Rust 3D engine built for agents, exposes B-rep modeling, a CLI, and MCP in place of headless Blender.",
+  "lead": {
+    "source": "github",
+    "name": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "zh": "纯 Rust 无头三维引擎，面向代理提供 B-rep 建模、命令行和 MCP 服务。",
+    "en": "Headless 3D in a small Rust binary: B-rep, CLI, and MCP so agents can model without a full Blender stack.",
+    "stars": 32325,
+    "gain": 993,
+    "why": "编程代理做三维时往往要驱动体积巨大的无头 Blender。Sculta 用单一 Rust 二进制承接网格、布尔和预览，并带 MCP，方便 Claude Code 一类工具直接调用。",
+    "whyEn": "Agents that need 3D still usually script a bulky headless Blender. Sculta is one Rust binary for meshes, booleans, previews, and MCP, which Claude Code and similar tools can call."
+  },
+  "sections": [
+    {
+      "title": "审美技能、论文配图与三维仿真",
+      "titleEn": "Taste skills, paper figures, and 3D scenes",
+      "items": [
+        {
+          "source": "github",
+          "name": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "zh": "给编程代理补上审美：艺术方向、参考图，并在浏览器里核对页面。",
+          "en": "Skills that push a coding agent toward art direction, your reference images, and a pass in the real browser.",
+          "stars": 131028,
+          "gain": 610
+        },
+        {
+          "source": "github",
+          "name": "xzx34/PaperDraw",
+          "url": "https://github.com/xzx34/PaperDraw",
+          "zh": "用 Claude Code 与 Codex 等代理画论文图表，多模型各出一版再由人选定。",
+          "en": "Several agents draft the same paper figure or table; a human chooses one, then it is proofed and placed in the LaTeX.",
+          "stars": 877,
+          "gain": 246
+        },
+        {
+          "source": "producthunt",
+          "name": "Infinomni",
+          "url": "https://www.producthunt.com/products/infinomni",
+          "zh": "用于创建和编辑较真实的三维仿真环境。",
+          "en": "Build and revise realistic 3D simulation scenes."
+        }
+      ]
+    },
+    {
+      "title": "代码审查、压缩输出与并行代理",
+      "titleEn": "Reviews, shorter traces, and parallel agents",
+      "items": [
+        {
+          "source": "github",
+          "name": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "zh": "为 Claude Code 等代理做代码审查、浏览器 QA、危险命令拦截，并让 PR 自带证据。",
+          "en": "Review, browser QA, a block on destructive commands, and pull requests that carry evidence, for Claude Code and peers.",
+          "stars": 144870,
+          "gain": 199
+        },
+        {
+          "source": "github",
+          "name": "JuliusBrussee/caveman",
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "zh": "技能加本地代理，缩短回答并压缩工具输出，原文仍可还原。",
+          "en": "A skill plus local proxy that shortens replies and tool output while the full original stays recoverable.",
+          "stars": 127509,
+          "gain": 209
+        },
+        {
+          "source": "producthunt",
+          "name": "B8Grid",
+          "url": "https://www.producthunt.com/products/b8grid",
+          "zh": "为并行运行的 AI 编程代理提供源代码管理。",
+          "en": "Version control for several coding agents running side by side."
+        },
+        {
+          "source": "producthunt",
+          "name": "MAO",
+          "url": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
+          "zh": "面向多代理编程的桌面应用。",
+          "en": "A desktop app made for coding with multiple agents."
+        }
+      ]
+    },
+    {
+      "title": "仓库图谱与可积累经验的代理",
+      "titleEn": "Repo graphs and agents that keep learning",
+      "items": [
+        {
+          "source": "github",
+          "name": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "zh": "把代码、文档、SQL 和配置打成可查询知识图谱，供 Claude Code 等使用，不靠向量库。",
+          "en": "Turn a repo plus docs, SQL, and configs into a queryable graph with explained edges and no vector database.",
+          "stars": 162480,
+          "gain": 317
+        },
+        {
+          "source": "github",
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "zh": "Nous Research 的可自学代理，能从经验里沉淀技能，并跨会话记住你。",
+          "en": "From Nous Research, an agent that writes skills from experience, searches its past chats, and keeps a picture of you.",
+          "stars": 274280,
+          "gain": 332
+        },
+        {
+          "source": "producthunt",
+          "name": "Vaultite",
+          "url": "https://www.producthunt.com/products/vaultite",
+          "zh": "由你和各个 AI 一起写的知识库。",
+          "en": "You and the AIs you use all write into the same knowledge base."
+        },
+        {
+          "source": "github",
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "zh": "精简的代理工具包，含统一模型接口、循环、终端界面和编程代理命令行。",
+          "en": "A small harness: one model API, an agent loop, a terminal UI, and a coding CLI you can extend.",
+          "stars": 127691,
+          "gain": 132
+        }
+      ]
+    }
+  ]
+}
