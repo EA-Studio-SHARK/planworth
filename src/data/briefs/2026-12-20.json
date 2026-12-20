@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-20",
+  "days": 1,
+  "headline": "给编程代理一份 DESIGN.md，就能按品牌设计语言出界面；技能包与开源编码代理同步升温。",
+  "headlineEn": "Hand coding agents a DESIGN.md and they can generate UI in a brand's visual language, as skill packs and open-source coding agents keep rising.",
+  "lead": {
+    "source": "github",
+    "name": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "zh": "把热门品牌设计系统整理成 DESIGN.md，丢进项目根目录，编程代理即可按同一套视觉语言生成界面。",
+    "en": "Brand systems distilled into DESIGN.md files you drop in a repo so agents can generate UI that stays on the same visual language.",
+    "stars": 142895,
+    "gain": 398,
+    "why": "每天用代理写前端时，缺的往往不是组件代码，而是一份代理能直接读的设计约束。这份清单把品牌设计语言写成纯 Markdown。",
+    "whyEn": "When agents write frontend code, the gap is often a design contract they can read. These files put brand language in plain markdown instead of design-tool exports."
+  },
+  "sections": [
+    {
+      "title": "终端里的编码代理，有的支持任务中途换模型",
+      "titleEn": "Coding agents in the terminal, and one that can swap models during a task",
+      "items": [
+        {
+          "source": "github",
+          "name": "anomalyco/opencode",
+          "url": "https://github.com/anomalyco/opencode",
+          "zh": "开源编码代理，可在本机通过包管理器或安装脚本使用。",
+          "en": "An open-source coding agent you can install locally with a package manager or a script.",
+          "stars": 234540,
+          "gain": 286
+        },
+        {
+          "source": "github",
+          "name": "anthropics/claude-code",
+          "url": "https://github.com/anthropics/claude-code",
+          "zh": "终端里的代理式编程工具，用自然语言处理代码库、例行任务和 git 流程。",
+          "en": "A terminal-native agent that navigates a codebase, runs chores, and talks git in plain language.",
+          "stars": 159783,
+          "gain": 150
+        },
+        {
+          "source": "github",
+          "name": "openai/codex",
+          "url": "https://github.com/openai/codex",
+          "zh": "本机终端里的 Codex 编码代理，另有编辑器插件和桌面端。",
+          "en": "OpenAI's local terminal coding agent, with optional IDE and desktop entry points.",
+          "stars": 139212,
+          "gain": 135
+        },
+        {
+          "source": "producthunt",
+          "name": "Perplexity for Engineering",
+          "url": "https://www.producthunt.com/products/perplexity-ai",
+          "zh": "编码代理可在同一任务进行到一半时更换所用模型。",
+          "en": "A coding agent built to change which model it uses while a task is still running."
+        }
+      ]
+    },
+    {
+      "title": "工程技能包、提示词手册与讲解视频模板",
+      "titleEn": "Engineering skill packs, a prompt handbook, and explainer templates",
+      "items": [
+        {
+          "source": "github",
+          "name": "addyosmani/agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "zh": "把资深工程里的流程、质量门和习惯，打包成编程代理可复用的技能。",
+          "en": "Packaged workflows and quality gates so coding agents follow senior-engineer habits across a project.",
+          "stars": 125800,
+          "gain": 155
+        },
+        {
+          "source": "github",
+          "name": "O2eg/prompt-and-agent-engineering",
+          "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+          "zh": "从写提示词、评测到用规格和代码评审约束编程代理的实践手册。",
+          "en": "A handbook on writing and judging prompts, then steering coding agents with specs, project rules, and review.",
+          "stars": 1111,
+          "gain": 95
+        },
+        {
+          "source": "github",
+          "name": "doorlessai/explainer-video",
+          "url": "https://github.com/doorlessai/explainer-video",
+          "zh": "以纯代码模板复刻讲解视频视觉风格，可供 Claude Code 等代理调用。",
+          "en": "Code-based templates that mimic popular explainer-video looks, meant to be driven by Claude Code and similar agents.",
+          "stars": 3952,
+          "gain": 325
+        }
+      ]
+    },
+    {
+      "title": "粘贴进模型前打码，以及代理侧的评测网关",
+      "titleEn": "Strip secrets before pasting, plus evals and a gateway for agent users",
+      "items": [
+        {
+          "source": "producthunt",
+          "name": "Wring 2.0",
+          "url": "https://www.producthunt.com/products/wring",
+          "zh": "在把内容粘贴进 AI 之前先打码密钥，可在 Mac 上离线完成。",
+          "en": "Strips secrets out of text on a Mac before it goes into an AI box, with no network required."
+        },
+        {
+          "source": "producthunt",
+          "name": "Agentrail",
+          "url": "https://www.producthunt.com/products/agentrail-2",
+          "zh": "面向 AI 代理使用者的分析、评测与网关。",
+          "en": "Dashboards, evals, and a proxy layer for people who operate AI agents."
+        },
+        {
+          "source": "github",
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "zh": "给代理接上网页检索与阅读，并连到财报、论文等数据源。",
+          "en": "Lets agents search and read the web, and pull from a library of filings, papers, and similar sources.",
+          "stars": 222011,
+          "gain": 277
+        }
+      ]
+    }
+  ]
+}
