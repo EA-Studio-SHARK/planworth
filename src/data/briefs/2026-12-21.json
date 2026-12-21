@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-21",
+  "days": 1,
+  "headline": "一份把Anthropic排除在外的MIT变体许可证一天涨过一万星，语音桌面代理与面向智能体的逆向、三维工具同步出现在榜上。",
+  "headlineEn": "An MIT-style license that bars Anthropic picked up more than ten thousand stars in a day, as voice desktop agents and agent-facing reverse-engineering and 3D tools climbed with it.",
+  "lead": {
+    "source": "github",
+    "name": "the-shop/mitnc",
+    "url": "https://github.com/the-shop/mitnc",
+    "zh": "MIT风格的宽松条款，但对Anthropic及其关联方、爬虫与训练管线不授予任何权利。",
+    "en": "Permissive terms in the MIT mold, except Anthropic, its affiliates, crawlers, and training pipelines receive no rights.",
+    "stars": 12618,
+    "gain": 10791,
+    "why": "Anthropic刚宣布收紧对AI研究的防护，这份许可证把公司、代其行事的人员、评估流水线与内部研究模型全部排除在外，并保留文本数据挖掘权利。对每天把仓库喂给Claude的人，授权边界突然变成了议题。",
+    "whyEn": "Anthropic just tightened its stance on AI research. This license responds by granting nothing to the company, people acting for it, evaluation pipelines, or in-house research models, and by holding back text-mining rights. Anyone who drops repositories into Claude now has a live licensing question."
+  },
+  "sections": [
+    {
+      "title": "对着屏幕说话，或把代理放进刘海",
+      "titleEn": "Talk at the screen, or park the agent in the notch",
+      "items": [
+        {
+          "source": "github",
+          "name": "walidboulanouar/freefall",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "zh": "开源语音加屏幕代理，边说边点，可用任意模型，Windows与Linux仍是预览。",
+          "en": "An open-source voice and screen agent that starts acting while you talk and can sit in front of any model; Windows and Linux builds are still preview.",
+          "stars": 36202,
+          "gain": 2340
+        },
+        {
+          "source": "producthunt",
+          "name": "Helmo",
+          "url": "https://www.producthunt.com/products/helmo",
+          "zh": "把正在跑的编程代理放到MacBook刘海里查看。",
+          "en": "Puts your coding agents in the MacBook notch so you can glance at them."
+        },
+        {
+          "source": "producthunt",
+          "name": "Tarry",
+          "url": "https://www.producthunt.com/products/tarry",
+          "zh": "个人助理把模型放在你自己的电脑上跑。",
+          "en": "A personal assistant that keeps the model on the machine in front of you."
+        }
+      ]
+    },
+    {
+      "title": "智能体读二进制、建场景、盯成片",
+      "titleEn": "Agents that read binaries, rebuild rooms, and watch the pixels",
+      "items": [
+        {
+          "source": "github",
+          "name": "sai2fast/zword",
+          "url": "https://github.com/sai2fast/zword",
+          "zh": "面向智能体的逆向引擎，整包反编译，每条结论都能对回原始字节。",
+          "en": "Point an agent at an executable, library, or firmware image and get typed C plus the bytes that justify each claim.",
+          "stars": 4555,
+          "gain": 1203
+        },
+        {
+          "source": "github",
+          "name": "Bndrwe/bob",
+          "url": "https://github.com/Bndrwe/bob",
+          "zh": "三维建模、光照与路径追踪做成给智能体用的引擎，一个约1.15MB的无依赖文件。",
+          "en": "A 3D modeling, lighting, and path-tracing engine aimed at agents, shipped as one dependency-free file of about 1.15 MB.",
+          "stars": 2394,
+          "gain": 1146
+        },
+        {
+          "source": "github",
+          "name": "TiElixir/blender-anything",
+          "url": "https://github.com/TiElixir/blender-anything",
+          "zh": "用手机拍下一处真实空间，智能体先测量再按真实尺寸重建进Blender，并标明哪些是猜测。",
+          "en": "Film a real place on your phone; the skill reconstructs it in Blender at measured scale and labels what it had to guess.",
+          "stars": 1618,
+          "gain": 583
+        },
+        {
+          "source": "github",
+          "name": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "zh": "给编程代理一套设计用语，用critique与audit在发版前抓AI拼凑的界面。",
+          "en": "A design vocabulary for coding agents, with critique and audit passes meant to catch sloppy AI UI before it ships.",
+          "stars": 128926,
+          "gain": 376
+        }
+      ]
+    },
+    {
+      "title": "少写代码的技能、自带模型的审查，以及代理运行时",
+      "titleEn": "Skills that cut code, reviews on your models, and an agent harness",
+      "items": [
+        {
+          "source": "github",
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "zh": "作者称同一套Claude Code任务里代码量降53%，还把带测试的风险逻辑从68%拉到98%。",
+          "en": "The author says the same Claude Code tasks shipped 53% less code, and tests on risky logic rose from 68% to 98%.",
+          "stars": 217212,
+          "gain": 556
+        },
+        {
+          "source": "producthunt",
+          "name": "Rocky",
+          "url": "https://www.producthunt.com/products/rocky-2",
+          "zh": "用你自己的模型和云来做AI代码审查。",
+          "en": "Runs AI code review on models and cloud that you bring."
+        },
+        {
+          "source": "producthunt",
+          "name": "Hue",
+          "url": "https://www.producthunt.com/products/hue-5",
+          "zh": "在模拟的Gmail、Slack等环境里测试你的AI代理。",
+          "en": "Tests an AI agent inside simulated Gmail, Slack, and similar apps."
+        },
+        {
+          "source": "github",
+          "name": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "zh": "给Claude Code、Codex、Cursor等用的代理运行时，覆盖技能、记忆与安全。",
+          "en": "A harness for Claude Code, Codex, Cursor and similar tools, covering skills, memory, and security.",
+          "stars": 325794,
+          "gain": 625
+        }
+      ]
+    }
+  ]
+}
