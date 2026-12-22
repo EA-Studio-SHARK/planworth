@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-22",
+  "days": 1,
+  "headline": "Archify 把想法和代码库变成可交互图，Orca 用自带订阅拉起机器人舰队，技能仓库与桌面控制也在同一天涌入编程代理。",
+  "headlineEn": "Archify turns ideas and repos into interactive diagrams, Orca runs bot fleets on your own subscriptions, and skill packs plus desktop control land in the same day's feed.",
+  "lead": {
+    "source": "github",
+    "name": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "zh": "面向 Claude Code 与 Cursor 的技能，把想法或仓库做成可离线改的交互 HTML 图。",
+    "en": "A skill for Claude Code, Codex, and Cursor that builds explorable HTML diagrams from ideas or repositories.",
+    "stars": 113061,
+    "gain": 15261,
+    "why": "当日涨星最多的是给编程代理用的作图技能，把方案和仓库收成可离线改的交互 HTML，并附架构诊断与 PR 走查。",
+    "whyEn": "The day's biggest star jump is a diagramming skill for coding agents: plans and repos become offline-editable HTML, with architecture checks and PR walkthroughs."
+  },
+  "sections": [
+    {
+      "title": "自带订阅的机器人调度",
+      "titleEn": "Bot fleets on your own plans",
+      "items": [
+        {
+          "source": "github",
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "zh": "用自己的 Claude Code 或 Codex 订阅跑一队机器人，可在桌面、手机和远程环境里调度。",
+          "en": "Run a fleet of bots on your own Claude Code or Codex plan, from desktop, phone, or a remote machine.",
+          "stars": 202558,
+          "gain": 3549
+        },
+        {
+          "source": "producthunt",
+          "name": "Raycast Agents",
+          "url": "https://www.producthunt.com/products/raycast",
+          "zh": "在一个 Mac 应用里同时跑 Claude Code 和 Codex。",
+          "en": "A Mac app that hosts Claude Code and Codex side by side."
+        },
+        {
+          "source": "producthunt",
+          "name": "WhatsUp",
+          "url": "https://www.producthunt.com/products/whatsup",
+          "zh": "找出正在让 Mac 发烫的那个 AI 代理。",
+          "en": "Pinpoint which AI agent is heating up your Mac."
+        }
+      ]
+    },
+    {
+      "title": "可组合的工程技能包",
+      "titleEn": "Composable engineering skills",
+      "items": [
+        {
+          "source": "github",
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "zh": "作者从日常 .agents 目录拿出可组合的工程技能，强调小块、可改、不绑死流程。",
+          "en": "Composable skills taken from a working .agents folder, kept small so you can adapt them instead of handing the process to a framework.",
+          "stars": 354762,
+          "gain": 898
+        },
+        {
+          "source": "github",
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "zh": "一套可组合技能加上初始指令，让编码代理按同一套软件开发方法做事。",
+          "en": "A methodology for coding agents built from composable skills and bootstrap instructions that keep the agent on those skills.",
+          "stars": 341908,
+          "gain": 571
+        },
+        {
+          "source": "github",
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "zh": "Anthropic 公开的 Agent Skills 实现，用文件夹里的说明、脚本和资源教 Claude 重复专项任务。",
+          "en": "Anthropic's public skills repo: folders of instructions, scripts, and assets that Claude loads for repeatable specialized work.",
+          "stars": 210613,
+          "gain": 353
+        }
+      ]
+    },
+    {
+      "title": "屏幕、桌面和视频进上下文",
+      "titleEn": "Screen, desktop, and video in context",
+      "items": [
+        {
+          "source": "github",
+          "name": "lymvista/DeskDive",
+          "url": "https://github.com/lymvista/DeskDive",
+          "zh": "开源 Rust 桌面控制，给任意模型做屏幕观察与键鼠操作，覆盖 Linux、Windows 与 macOS。",
+          "en": "A native Rust desktop agent for Linux, Windows, and macOS that lets any model see the screen and drive pointer and keyboard.",
+          "stars": 5023,
+          "gain": 498
+        },
+        {
+          "source": "github",
+          "name": "clipy-recorder/claude-watch-video",
+          "url": "https://github.com/clipy-recorder/claude-watch-video",
+          "zh": "给 Claude Code 加 /watch，可看 YouTube、Loom 或 MP4，并按时间戳回答。",
+          "en": "Adds a /watch command so Claude Code can answer questions about YouTube, Loom, or local video with timestamps.",
+          "stars": 713,
+          "gain": 277
+        },
+        {
+          "source": "github",
+          "name": "clipy-recorder/claude-code-screen-recorder",
+          "url": "https://github.com/clipy-recorder/claude-code-screen-recorder",
+          "zh": "录屏后把语音、点击和关键截图交给 Claude Code，一条命令装好 Record 与 /record。",
+          "en": "One-command setup that lets you show Claude Code your screen while you talk, with a Record control and /record.",
+          "stars": 742,
+          "gain": 174
+        }
+      ]
+    },
+    {
+      "title": "线路切换与 SEO 对话",
+      "titleEn": "Provider switching and SEO chat",
+      "items": [
+        {
+          "source": "github",
+          "name": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "zh": "在桌面里一键切换各家 API，并集中管理 MCP、技能和提示词，覆盖 Claude Code 与 Codex。",
+          "en": "A desktop manager that switches API providers for Claude Code, Codex, and other CLIs, and keeps MCP, skills, and prompts in one place.",
+          "stars": 163024,
+          "gain": 251
+        },
+        {
+          "source": "producthunt",
+          "name": "SEO MCP by Screpy",
+          "url": "https://www.producthunt.com/products/screpy",
+          "zh": "把 SEO 数据接到 ChatGPT、Claude、Cursor 和 Codex 里提问。",
+          "en": "Ask ChatGPT, Claude, Cursor, or Codex questions against your SEO metrics."
+        }
+      ]
+    }
+  ]
+}
