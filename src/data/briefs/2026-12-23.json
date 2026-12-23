@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-23",
+  "days": 1,
+  "headline": "编程代理这一天在补上下文、压缩输出、过代码审查。开源套件把循环做成可扩展件，仓库也被编成可查询知识图。",
+  "headlineEn": "Coding agents spent the day on context, shorter outputs, and review. An open harness makes the loop yours to extend, and repos become graphs you can query.",
+  "lead": {
+    "source": "github",
+    "name": "earendil-works/pi",
+    "url": "https://github.com/earendil-works/pi",
+    "zh": "可自己改装的 agent harness，带模型接口、循环、终端界面和编程命令行。",
+    "en": "A harness you can reshape, with a model API, an agent loop, a terminal UI, and a coding CLI.",
+    "stars": 128593,
+    "gain": 464,
+    "why": "它把模型调用、agent 循环和终端界面收成一套可自己改的 harness，默认刻意不做子代理和计划模式，让你用扩展和包按自己的工作流拼装。",
+    "whyEn": "It packs model calls, the agent loop, and a terminal UI into a harness you can reshape. Defaults skip sub-agents and plan mode so you add extensions and packages that match how you already work."
+  },
+  "sections": [
+    {
+      "title": "把仓库和会话编成可复用上下文",
+      "titleEn": "Repos and chats compiled into reusable context",
+      "items": [
+        {
+          "source": "github",
+          "name": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "zh": "把代码、文档、SQL 和 PDF 编成可查询知识图，边可解释且不用向量库。",
+          "en": "Parse a repo, docs, SQL, and PDFs into a graph you can query, with explained edges and no vector store.",
+          "stars": 164052,
+          "gain": 402
+        },
+        {
+          "source": "github",
+          "name": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "zh": "跨会话记下代理做过的事，压缩后再注入后续对话。",
+          "en": "It keeps what an agent did, compresses it, and feeds the useful bits into the next session.",
+          "stars": 123878,
+          "gain": 129
+        },
+        {
+          "source": "github",
+          "name": "mirabase/mirabase",
+          "url": "https://github.com/mirabase/mirabase",
+          "zh": "按任务编译带引用和 token 预算的上下文包，多客户端共用一个 Space。",
+          "en": "A compiler builds one cited, budgeted context pack per task, shared by Claude Code, Codex, Cursor, and other MCP clients.",
+          "stars": 1229,
+          "gain": 105
+        }
+      ]
+    },
+    {
+      "title": "界面品味与上线前的审查",
+      "titleEn": "Taste checks and review before a merge",
+      "items": [
+        {
+          "source": "github",
+          "name": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "zh": "给编程代理补美术方向、参考图和浏览器核对，少出套模板页面。",
+          "en": "Skills that steer layout and copy with art direction, reference images, and a browser pass instead of stock AI pages.",
+          "stars": 132502,
+          "gain": 388
+        },
+        {
+          "source": "producthunt",
+          "name": "tastelab",
+          "url": "https://www.producthunt.com/products/tastelab-2",
+          "zh": "在编程代理动手之前，先挑选界面草图。",
+          "en": "Select interface sketches up front so the coding agent is not inventing the look as it goes."
+        },
+        {
+          "source": "producthunt",
+          "name": "MotionUIKit",
+          "url": "https://www.producthunt.com/products/motionuikit",
+          "zh": "自称是设计工程师的眼睛，补上 AI 代理原先没有的那一视。",
+          "en": "A design-engineer's eye that the product says AI agents have been missing."
+        },
+        {
+          "source": "github",
+          "name": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "zh": "审查代理写出的代码，拦截破坏性命令，并让 PR 带上自己的证据。",
+          "en": "Review diffs, run browser checks, block destructive commands, and open PRs that already carry the evidence.",
+          "stars": 145447,
+          "gain": 142
+        },
+        {
+          "source": "github",
+          "name": "JuliusBrussee/caveman",
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "zh": "压缩回答和工具输出，README 称每道已解题花费比 Codex 低百分之二十一。",
+          "en": "A skill plus local proxy that shortens replies and tool output. The README reports 21 percent less spend than Codex per solved task.",
+          "stars": 128285,
+          "gain": 190
+        },
+        {
+          "source": "producthunt",
+          "name": "Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude",
+          "zh": "定位在编程、设计和三维搭建的 Anthropic 新模型。",
+          "en": "Anthropic's newest model, framed around code, design work, and 3D scenes."
+        }
+      ]
+    },
+    {
+      "title": "把多个代理当成一套工作班子",
+      "titleEn": "Treat a set of agents as one crew",
+      "items": [
+        {
+          "source": "github",
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "zh": "会记住偏好、检索旧对话，并把复杂任务收成可复用技能。",
+          "en": "It stores your preferences, searches old threads, and turns hard jobs into skills you can reuse.",
+          "stars": 275528,
+          "gain": 278
+        },
+        {
+          "source": "github",
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "zh": "用看板编排一组工作代理，按人分配目标并跟踪任务与花费。",
+          "en": "A dashboard that assigns goals to a team of agents and tracks the work and the bill in one place.",
+          "stars": 123777,
+          "gain": 204
+        },
+        {
+          "source": "producthunt",
+          "name": "T3 Air",
+          "url": "https://www.producthunt.com/products/t3-air",
+          "zh": "给 T3 Code 用的免费云端代理。",
+          "en": "No-cost cloud agents aimed at T3 Code users."
+        }
+      ]
+    }
+  ]
+}
