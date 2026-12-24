@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-24",
+  "days": 1,
+  "headline": "把品牌 DESIGN.md 丢进仓库，编程代理就能按同一套视觉语言出界面；同期还有压缩仓库体积的 nano 技能，以及可在自有套餐上云端跑 Claude Code 的托管。",
+  "headlineEn": "Drop a brand DESIGN.md into the repo so coding agents build UI in that visual language. Also this week: a skill that keeps agent code small, and cloud hosts for Claude Code on the plan you already pay for.",
+  "lead": {
+    "source": "github",
+    "name": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "zh": "整理各品牌设计系统的 DESIGN.md，放进项目根目录后，编程代理可按同一套视觉规则生成界面。",
+    "en": "Markdown design-system files taken from well-known brands. Put one in the project root so coding agents generate UI against the same tokens and rules.",
+    "stars": 145154,
+    "gain": 700,
+    "why": "每天用编程代理出页面，难处往往是视觉对不齐。这份清单把品牌设计规则写成纯 Markdown，代理读完即可按同一套语言搭界面，不用导出 Figma，也不用自建 schema。",
+    "whyEn": "Visual drift is the usual failure when agents ship UI. These markdown files give Claude and Cursor the tokens and rules in plain text, with no Figma export and no custom schema."
+  },
+  "sections": [
+    {
+      "title": "设计语言、工程门禁，写成代理可执行的技能",
+      "titleEn": "Design language and engineering gates, packaged as agent skills",
+      "items": [
+        {
+          "source": "github",
+          "name": "NVlabs/nanolize",
+          "url": "https://github.com/NVlabs/nanolize",
+          "zh": "从第一行就让代理写精简代码，也可把现有仓库改写成 nano 仓库并保留你选定的行为。",
+          "en": "An always-on skill that keeps agent-written code small from the first pass, plus a rewriter that turns an existing repo compact while keeping the behaviors you choose.",
+          "stars": 2145,
+          "gain": 320
+        },
+        {
+          "source": "github",
+          "name": "addyosmani/agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "zh": "把资深工程师的流程、质量门禁和评审习惯打成技能包，让编程代理从定义、实现、测试到上线按同一套规矩走。",
+          "en": "Workflows, quality gates, and review habits packaged so coding agents follow the same path from spec through test, review, and ship.",
+          "stars": 126507,
+          "gain": 199
+        },
+        {
+          "source": "producthunt",
+          "name": "Cherrypick",
+          "url": "https://www.producthunt.com/products/cherrypick-2",
+          "zh": "依据视觉参考生成可供 AI 使用的设计指令。",
+          "en": "Takes a visual reference and writes design instructions an agent can consume."
+        }
+      ]
+    },
+    {
+      "title": "开源编程代理，以及按自有套餐在云端跑",
+      "titleEn": "An open-source coding agent, and running yours in the cloud on your plan",
+      "items": [
+        {
+          "source": "github",
+          "name": "anomalyco/opencode",
+          "url": "https://github.com/anomalyco/opencode",
+          "zh": "开源的终端编程代理，可用安装脚本或包管理器装到本机。",
+          "en": "A terminal coding agent you can install locally via script or package manager.",
+          "stars": 235705,
+          "gain": 312
+        },
+        {
+          "source": "producthunt",
+          "name": "Statefold",
+          "url": "https://www.producthunt.com/products/statefold-2",
+          "zh": "在云端运行 Claude Code、Codex 等代理，费用走你自己的套餐。",
+          "en": "Host Claude Code, Codex, and similar agents in the cloud while billing stays on the plan you already pay for."
+        },
+        {
+          "source": "producthunt",
+          "name": "Lelu",
+          "url": "https://www.producthunt.com/products/lelu-ai",
+          "zh": "面向 Claude Code、Codex 与其他 AI 代理提供护栏约束。",
+          "en": "Puts limits around Claude Code, Codex, and other AI agents."
+        },
+        {
+          "source": "producthunt",
+          "name": "Snugward",
+          "url": "https://www.producthunt.com/products/snugward",
+          "zh": "扫描 Mac 上泄露的 API 密钥，并清掉无用文件。",
+          "en": "Looks through a Mac for exposed API keys and throws away the clutter."
+        }
+      ]
+    },
+    {
+      "title": "代理接网页与桌面，再按讲解频道风格出片",
+      "titleEn": "Agents on the web and desktop, plus explainers in known channel styles",
+      "items": [
+        {
+          "source": "github",
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "zh": "给代理接上网页检索与阅读，并连到 Alexandria 数据源；本仓库含本地二进制、自托管服务和 SDK。",
+          "en": "Connects agents to live web pages and to Alexandria for source documents. This repo covers the local binary, self-hosted server, and SDKs.",
+          "stars": 223494,
+          "gain": 340
+        },
+        {
+          "source": "github",
+          "name": "saadkamal/opensky",
+          "url": "https://github.com/saadkamal/opensky",
+          "zh": "语音或文字操控桌面窗口，可接 ChatGPT 或 Gemini Live，也可用 Ollama 与 Whisper 离线跑。",
+          "en": "A desktop agent for Mac, Windows, and Linux that clicks and types from voice or text, with ChatGPT, Gemini Live, or fully local Ollama and Whisper.",
+          "stars": 7883,
+          "gain": 401
+        },
+        {
+          "source": "github",
+          "name": "doorlessai/explainer-video",
+          "url": "https://github.com/doorlessai/explainer-video",
+          "zh": "纯代码复刻百余个 YouTube 讲解频道风格，作为 Claude Code、Codex 与 Cursor 技能在本地出片。",
+          "en": "Three.js and Canvas templates that mimic well-known explainer channels, shipped as a skill for Claude Code, Codex, and Cursor to render locally.",
+          "stars": 5855,
+          "gain": 420
+        },
+        {
+          "source": "producthunt",
+          "name": "edie",
+          "url": "https://www.producthunt.com/products/edie",
+          "zh": "用描述来剪视频的代理式编辑器。",
+          "en": "An agentic editor that cuts video from a written description."
+        }
+      ]
+    }
+  ]
+}
