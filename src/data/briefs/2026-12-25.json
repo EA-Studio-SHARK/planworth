@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-25",
+  "days": 1,
+  "headline": "语音屏幕代理扎堆开源，Freefall 可接任意模型，本地电脑操控与编程代理技能一并升温。",
+  "headlineEn": "Open-source voice-and-screen agents pile up, while local computer-use and coding-agent skills move in parallel.",
+  "lead": {
+    "source": "github",
+    "name": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "zh": "开源语音与屏幕代理，边说边点，可接云端或本机上的任意模型。",
+    "en": "An open-source voice and screen agent that clicks while you talk and works with cloud or local models.",
+    "stars": 42806,
+    "gain": 1052,
+    "why": "它把屏幕和语音一起流给代理，边说边开始动手，并把即时判断交给小模型、规划交给大模型，官方说明可接 OpenAI、Anthropic、Gemini、OpenRouter 或本机模型。",
+    "whyEn": "It streams screen and voice together, starts acting mid-sentence, and splits snap judgments from planning across models, including OpenAI, Anthropic, Gemini, OpenRouter, or a model on your machine."
+  },
+  "sections": [
+    {
+      "title": "对着屏幕说话的电脑代理",
+      "titleEn": "Desktop agents you drive by voice",
+      "items": [
+        {
+          "source": "github",
+          "name": "PycKamil/skyfall",
+          "url": "https://github.com/PycKamil/skyfall",
+          "zh": "本地优先的 macOS 电脑操控代理，用 Gemma 与 Apple Core AI 看屏幕并提议操作，数据不送云端。",
+          "en": "A Mac computer-use agent that plans on-device with Gemma and Apple Core AI, and keeps the screen off the cloud.",
+          "stars": 2678,
+          "gain": 665
+        },
+        {
+          "source": "github",
+          "name": "MiG-NJU/MiniSkydive",
+          "url": "https://github.com/MiG-NJU/MiniSkydive",
+          "zh": "边听边做的开源全双工桌面代理，电脑为主，安卓等为预览。",
+          "en": "An open-source full-duplex desktop agent that starts acting before you finish speaking.",
+          "stars": 1228,
+          "gain": 283
+        },
+        {
+          "source": "producthunt",
+          "name": "Fastdive",
+          "url": "https://www.producthunt.com/products/fastdive",
+          "zh": "对着 Mac 说话，它看见屏幕并动手做事。",
+          "en": "Speak to a Mac that watches the screen and carries out the work."
+        },
+        {
+          "source": "github",
+          "name": "qybaihe/skyphone",
+          "url": "https://github.com/qybaihe/skyphone",
+          "zh": "单文件 Rust 命令行经 WebRTC 把安卓屏幕接到 ChatGPT Skydive，用语音或文字实时操控。",
+          "en": "A single-binary Rust CLI that pipes an Android screen to ChatGPT Skydive over WebRTC for live voice or text control.",
+          "stars": 1093,
+          "gain": 104
+        }
+      ]
+    },
+    {
+      "title": "编程代理的技能、品味与云栈",
+      "titleEn": "Skills, taste, and a stack per agent",
+      "items": [
+        {
+          "source": "github",
+          "name": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "zh": "面向 Claude Code、Codex 与 Cursor 的代理驾驭层，覆盖技能、记忆、安全与调研优先开发。",
+          "en": "A harness for Claude Code, Codex, Cursor and similar tools, covering skills, memory, security and research-first work.",
+          "stars": 328201,
+          "gain": 676
+        },
+        {
+          "source": "github",
+          "name": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "zh": "给编程代理一套设计用语，用点评和审计拦住准备发出的 AI 糙活。",
+          "en": "A design vocabulary for coding agents, with critique and audit passes meant to catch slop before it ships.",
+          "stars": 130631,
+          "gain": 422
+        },
+        {
+          "source": "github",
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "zh": "让代理按最懒的资深工程师思路写代码，README 称基准中代码量减少百分之五十三。",
+          "en": "It pushes the agent toward the least code that still works. The README reports 53 percent less code on a Claude Code benchmark.",
+          "stars": 219346,
+          "gain": 453
+        },
+        {
+          "source": "producthunt",
+          "name": "21st",
+          "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+          "zh": "把你的设计品味教给编程代理。",
+          "en": "Show a coding agent the design taste you want it to follow."
+        },
+        {
+          "source": "producthunt",
+          "name": "Railway Express",
+          "url": "https://www.producthunt.com/products/railway-2",
+          "zh": "给每个编程代理单独复制一份你的云端技术栈。",
+          "en": "Each coding agent gets a separate copy of your cloud stack."
+        }
+      ]
+    },
+    {
+      "title": "许可条款、提示词与本地权重",
+      "titleEn": "Licenses, prompts, and local weights",
+      "items": [
+        {
+          "source": "github",
+          "name": "the-shop/mitnc",
+          "url": "https://github.com/the-shop/mitnc",
+          "zh": "宽松条款按 MIT 风格，但对 Anthropic 另行保留权利，仓库称 1.1 改为按捕获行为排除。",
+          "en": "MIT-style terms that withhold rights from Anthropic, with 1.1 shifting the exclusion to capture-style conduct.",
+          "stars": 24191,
+          "gain": 648
+        },
+        {
+          "source": "github",
+          "name": "f/prompts.chat",
+          "url": "https://github.com/f/prompts.chat",
+          "zh": "社区提示词库，可自托管，面向 ChatGPT、Claude 等多模型。",
+          "en": "A community prompt library you can self-host, aimed at ChatGPT, Claude and other models.",
+          "stars": 181185,
+          "gain": 470
+        },
+        {
+          "source": "producthunt",
+          "name": "Muse Glimmer 1.5",
+          "url": "https://www.producthunt.com/products/muse-by-meta",
+          "zh": "三百亿参数开源权重模型，用于本地编程与代理。",
+          "en": "A 30B open-weight model for local coding and agents."
+        }
+      ]
+    }
+  ]
+}
