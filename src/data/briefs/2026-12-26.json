@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-26",
+  "days": 1,
+  "headline": "Alma 把 Claude Code、Codex 与 pi 收成跨端聊天，Orca 用自有订阅拉起机器人舰队，技能仓库、屏幕录制和代理存储同一天挤进工作流。",
+  "headlineEn": "Alma puts Claude Code, Codex and pi on one cross-device chat surface, Orca runs bot fleets on subscriptions you already pay for, and skills repos, screen capture and agent storage land in the same roundup.",
+  "lead": {
+    "source": "github",
+    "name": "yetone/alma",
+    "url": "https://github.com/yetone/alma",
+    "zh": "跨端代理控制台，把 Claude Code、Codex 和 pi 列成聊天，并标出谁在等你。",
+    "en": "A cross-device console that lists Claude Code, Codex and pi as chats and marks which session is waiting on you.",
+    "stars": 5019,
+    "gain": 3308,
+    "why": "每天同时开着多个编码代理的人，缺的是一张能跨设备插话的面板，而不是再多一个终端窗口。",
+    "whyEn": "If you already keep several coding agents open, the gap is a panel you can answer from any device, not another terminal window."
+  },
+  "sections": [
+    {
+      "title": "自有订阅上的机器人舰队和代理文件落盘",
+      "titleEn": "Bot fleets on your own subscriptions, and where agent files live",
+      "items": [
+        {
+          "source": "github",
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "zh": "用自己的 Claude Code 或 Codex 订阅拉起机器人舰队，可从 Slack 或手机下达任务。",
+          "en": "Stand up a bot fleet on a Claude Code or Codex subscription you already have, and send jobs from Slack or a phone.",
+          "stars": 213524,
+          "gain": 2417
+        },
+        {
+          "source": "producthunt",
+          "name": "n8n Werk",
+          "url": "https://www.producthunt.com/products/n8n-io",
+          "zh": "开源工作区里同时跑编码代理和机器人。",
+          "en": "Open-source workspace where coding agents and bots run side by side."
+        },
+        {
+          "source": "github",
+          "name": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "zh": "桌面里切换 Claude Code、Codex 等接口提供方，并集中改 MCP、技能和提示词，不用手改配置文件。",
+          "en": "A desktop app to switch API providers for Claude Code and Codex, and to edit MCP, skills and prompts without hand-editing config files.",
+          "stars": 164065,
+          "gain": 233
+        },
+        {
+          "source": "producthunt",
+          "name": "Vercel Drives",
+          "url": "https://www.producthunt.com/products/vercel",
+          "zh": "给代理提供不依赖沙箱的持久文件存储。",
+          "en": "File storage that remains for agents, described as working without a sandbox."
+        }
+      ]
+    },
+    {
+      "title": "技能包从个人目录走进公共仓库",
+      "titleEn": "Skill packs moving from private folders to public repos",
+      "items": [
+        {
+          "source": "github",
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "zh": "从作者自己的 .agents 目录公开的工程技能包，强调小块、可改、可组合，而不是接管整套流程。",
+          "en": "Skill files from the author's own .agents directory: small, editable, composable pieces that do not take over the whole process.",
+          "stars": 357538,
+          "gain": 567
+        },
+        {
+          "source": "github",
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "zh": "一套面向编码代理的技能框架和开发方法，说明里覆盖 Claude Code、Codex、Cursor 等多种客户端。",
+          "en": "A skills framework and development method for coding agents, with notes for Claude Code, Codex, Cursor and other clients.",
+          "stars": 343744,
+          "gain": 391
+        },
+        {
+          "source": "github",
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "zh": "Anthropic 公开的 Agent Skills 实现，用文件夹里的说明、脚本和资源让 Claude 按任务加载。",
+          "en": "Public skill folders from Anthropic that Claude loads on demand, mixing instructions, scripts and supporting files.",
+          "stars": 212267,
+          "gain": 332
+        }
+      ]
+    },
+    {
+      "title": "录屏、视频和桌面变成代理上下文",
+      "titleEn": "Screen, video and desktop as agent context",
+      "items": [
+        {
+          "source": "github",
+          "name": "clipy-recorder/claude-code-screen-recorder",
+          "url": "https://github.com/clipy-recorder/claude-code-screen-recorder",
+          "zh": "录屏按钮接到 Claude Code：边点边说，停录后它读到你的话、点击和关键画面。",
+          "en": "Adds a recorder to Claude Code so you can click and talk; speech, clicks and key frames are what it receives after you stop.",
+          "stars": 958,
+          "gain": 109
+        },
+        {
+          "source": "github",
+          "name": "clipy-recorder/video-to-markdown",
+          "url": "https://github.com/clipy-recorder/video-to-markdown",
+          "zh": "把 YouTube、Loom 或本地 MP4 转成带时间戳、关键片段和截图的 Markdown，供代理阅读。",
+          "en": "Feed agents a Markdown briefing built from a YouTube link, a Loom share or a local MP4, including when things happened and what the frames looked like.",
+          "stars": 962,
+          "gain": 123
+        },
+        {
+          "source": "github",
+          "name": "lymvista/DeskDive",
+          "url": "https://github.com/lymvista/DeskDive",
+          "zh": "Linux、macOS 与 Windows 上的桌面控制端，给任意模型和 MCP 看屏幕、接管键鼠，项目写明零遥测。",
+          "en": "Desktop control on Linux, macOS and Windows for any model or MCP session, with screen view and input takeover; the project states zero telemetry.",
+          "stars": 6366,
+          "gain": 213
+        },
+        {
+          "source": "github",
+          "name": "clipy-recorder/codex-screen-recorder",
+          "url": "https://github.com/clipy-recorder/codex-screen-recorder",
+          "zh": "Codex 也可录屏口述，或直接看视频，仓库写明一条命令完成安装。",
+          "en": "The same screen-recording idea for Codex: talk over a capture, or point it at a video; the repo describes a one-command install.",
+          "stars": 898,
+          "gain": 106
+        }
+      ]
+    }
+  ]
+}
